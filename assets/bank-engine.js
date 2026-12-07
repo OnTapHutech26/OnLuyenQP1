@@ -56,7 +56,8 @@
       if(mode.originalRatio!==undefined&&!finite(mode.originalRatio,0,1))throw Error('Tỉ lệ nguồn phải nằm từ 0 đến 1.');
       return mode;
     });
-    return {id,title,subtitle:text(subject.subtitle||raw.subtitle||raw.description),icon:text(subject.icon||raw.icon,'📘').slice(0,12),theme:text(subject.theme||raw.theme,'violet'),version:hash(JSON.stringify({questions:questions.map(q=>[q.id,q.fingerprint]),modes})),questions,topics:topics.filter(t=>questions.some(q=>q.topicId===t.id)),modes};
+    const referenceQuestions=(Array.isArray(raw.referenceQuestions)?raw.referenceQuestions:[]).map(q=>({id:text(q.id),question:text(q.question),options:Array.isArray(q.options)?q.options.map(x=>text(x)):[],note:text(q.note),recordedSelectionIndex:Number.isInteger(q.recordedSelectionIndex)?q.recordedSelectionIndex:null})).filter(q=>q.question&&q.options.length===4);
+    return {id,title,subtitle:text(subject.subtitle||raw.subtitle||raw.description),icon:text(subject.icon||raw.icon,'📘').slice(0,12),theme:text(subject.theme||raw.theme,'violet'),version:hash(JSON.stringify({questions:questions.map(q=>[q.id,q.fingerprint]),modes})),questions,referenceQuestions,totalQuestionCount:questions.length+referenceQuestions.length,bankNote:text(raw.bankNote),topics:topics.filter(t=>questions.some(q=>q.topicId===t.id)),modes};
   }
   function historyFor(history,q){const h=history?.questions;if(!h||!own(h,q.id))return null;const item=h[q.id];return item?.fingerprint===q.fingerprint?item:null;}
   function poolFor(bank,mode,topic='all'){return bank.questions.filter(q=>(topic==='all'||q.topicId===topic)&&(!mode.topicIds||mode.topicIds.includes(q.topicId)));}

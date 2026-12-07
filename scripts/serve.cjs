@@ -2,7 +2,7 @@
 'use strict';
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
 const {generateCatalog}=require('./build.cjs');
-const root=path.resolve(__dirname,'..'),port=Number(process.env.PORT)||8816;
+const root=path.resolve(__dirname,'..'),port=Number(process.env.PORT)||8817;
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2'};
 const server=http.createServer((request,response)=>{
   try{

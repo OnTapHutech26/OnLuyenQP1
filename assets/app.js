@@ -20,7 +20,7 @@
   }
   function validSaved(id){const b=banks.get(id),a=storage.get(attemptKey(id));return b&&a?.version===b.version&&Array.isArray(a.ids)&&a.ids.length?a:null;}
   function toast(message){let el=$('genericToast');if(!el){el=document.createElement('div');el.id='genericToast';el.className='mm-toast';el.setAttribute('role','status');document.body.append(el);}el.textContent=message;el.classList.add('show');clearTimeout(el._timer);el._timer=setTimeout(()=>el.classList.remove('show'),4000);}
-  function resetGestures(){transitionToken++;transitionLocked=false;touchStart=null;gestureProgress=0;wheelAccum=0;wheelCooldownUntil=0;suppressClickUntil=0;clearTimeout(wheelTimer);}
+  function resetGestures(){window.cancelCoverflowAnimation?.();transitionToken++;transitionLocked=false;touchStart=null;gestureProgress=0;wheelAccum=0;wheelCooldownUntil=0;suppressClickUntil=0;clearTimeout(wheelTimer);}
   function config(){const m=selectedMode();return {subject:selectedSubject,code:m?.code,scope:scopeTopic(),version:bank?.version};}
   getSessionConfig=config;
   isSameSession=(a,b)=>!!a&&!!b&&a.subject===b.subject&&a.code===b.code&&a.scope===b.scope&&a.version===b.version;
@@ -82,8 +82,10 @@
     if(!q.rationale||card.querySelector('.question-explanation'))return;
     const detail=document.createElement('details');detail.className='question-explanation';
     const summary=document.createElement('summary');summary.textContent='Xem giải thích';const p=document.createElement('p');p.textContent=q.rationale;detail.append(summary,p);
-    const pages=[...new Set(q.sourceRefs.flatMap(s=>s.pdfPages||[]))];
-    if(pages.length){const note=document.createElement('p');note.className='question-source-note';note.textContent='Tham chiếu: trang '+(pages.length>1?pages[0]+'–'+pages.at(-1):pages[0]);detail.append(note);}
+    const bookPages=[...new Set(q.sourceRefs.flatMap(s=>s.bookPages||[]))],pdfPages=[...new Set(q.sourceRefs.flatMap(s=>s.pdfPages||[]))];
+    const pages=bookPages.length?bookPages:pdfPages;
+    if(pages.length){const note=document.createElement('p');note.className='question-source-note';note.textContent=(bookPages.length?'Trang giáo trình: ':'Trang PDF: ')+pages.join(', ');detail.append(note);}
+    for(const ref of q.sourceRefs){if(!ref.url||!/^https:\/\//.test(ref.url))continue;const link=document.createElement('a');link.href=ref.url;link.textContent=ref.title||'Nguồn đối chiếu';link.target='_blank';link.rel='noopener noreferrer';detail.append(link);}
     detail.addEventListener('toggle',()=>requestAnimationFrame(layoutCoverflowStage));card.append(detail);
   }
   const baseCard=createQuestionCard;
@@ -175,6 +177,15 @@
       const copy=document.createElement('span');copy.className='generic-mode-copy';const title=document.createElement('strong');title.textContent=m.title;copy.append(title,document.createElement('small'));button.append(icon,copy);
       button.onclick=()=>{studyCode=m.code;setupInfo();};list.append(button);
     }
+    document.getElementById('bankReferences')?.remove();
+    if(bank.referenceQuestions.length){
+      const details=document.createElement('details');details.id='bankReferences';details.className='bank-references';
+      const summary=document.createElement('summary');summary.textContent=`Câu cần đối chiếu · ${bank.referenceQuestions.length} câu`;details.append(summary);
+      const intro=document.createElement('p');intro.textContent=bank.bankNote;details.append(intro);
+      for(const q of bank.referenceQuestions){const article=document.createElement('article'),h=document.createElement('h3'),note=document.createElement('p');h.textContent=q.question;article.append(h);
+        q.options.forEach((text,i)=>{const p=document.createElement('p');p.textContent='ABCD'[i]+'. '+text;article.append(p);});note.className='reference-note';note.textContent=q.note+(q.recordedSelectionIndex!==null?' Lựa chọn đã ghi nhận: '+'ABCD'[q.recordedSelectionIndex]+'. Chưa có khóa LMS.':'');article.append(note);details.append(article);}
+      homeQuizSetup.append(details);
+    }
     setMascotExpression('studying');homeModal.hidden=false;setupInfo();list.querySelector('button')?.focus();
   };
   async function openSelection(id,code){await activate(id);if(code){const m=bank.modes.find(x=>x.code===code||'@'+x.engine===code);if(!m){toast('Môn này không bật dạng ôn đó.');return;}studyCode=m.code;}openQuizSetup();}
@@ -185,7 +196,7 @@
   },true);
   backToSelectionButton.addEventListener('click',event=>{event.preventDefault();event.stopImmediatePropagation();checkpoint();stopTimer();switchScreen(homeScreen,false);},true);
   scopeSelect.addEventListener('change',()=>{if(bank)setupInfo();});
-  quiz.addEventListener('click',event=>{const option=event.target.closest('button.option');if(!option)return;const q=questionQueue.find(q=>q.id===option.dataset.questionId);if(!q||!selectedAnswers.has(q.id))return;explain(option.closest('.question-card'),q);recordAnswers();syncControls();checkpoint();requestAnimationFrame(layoutCoverflowStage);});
+  quiz.addEventListener('click',event=>{if(transitionLocked||touchStart||Date.now()<suppressClickUntil)return;const option=event.target.closest('button.option');if(!option)return;const q=questionQueue.find(q=>q.id===option.dataset.questionId);if(!q||!selectedAnswers.has(q.id))return;explain(option.closest('.question-card'),q);recordAnswers();syncControls();checkpoint();requestAnimationFrame(layoutCoverflowStage);});
   document.addEventListener('keydown',event=>{if(activeScreen!==studyScreen||/INPUT|SELECT|TEXTAREA/.test(event.target.tagName)||event.ctrlKey||event.metaKey||event.altKey)return;const delta={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[event.key];if(delta&&questionQueue.length&&!transitionLocked&&activeQuestionIndex+delta>=0&&activeQuestionIndex+delta<questionQueue.length){event.preventDefault();settleCoverflow(delta,0);}});
   window.addEventListener('pagehide',checkpoint);window.addEventListener('beforeunload',checkpoint);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&activeScreen===studyScreen)runTimer();});
@@ -206,7 +217,7 @@
     for(const id of StudyCatalog.ids()){
       const b=banks.get(id),tile=document.createElement('button');tile.type='button';tile.className='home-tile tile-generic';tile.dataset.homeAction=id;tile.dataset.search=b.title+' '+b.subtitle;tile.dataset.theme=['blue','green','rose','amber','violet'].includes(b.theme)?b.theme:'violet';
       const icon=document.createElement('span');icon.className='tile-icon subject-icon';icon.setAttribute('aria-hidden','true');icon.textContent=b.icon;
-      const title=document.createElement('h3');title.textContent=b.title;const detail=document.createElement('p');detail.textContent=b.questions.length.toLocaleString('vi-VN')+' câu'+(b.subtitle?' · '+b.subtitle:'');detail.className='subject-count';
+      const title=document.createElement('h3');title.textContent=b.title;const detail=document.createElement('p');detail.textContent=b.totalQuestionCount.toLocaleString('vi-VN')+' câu'+(b.subtitle?' · '+b.subtitle:'');detail.className='subject-count';
       tile.append(icon,title,detail);grid.append(tile);
     }
     const problem=StudyCatalog.error(),invalid=Object.keys(StudyCatalog.errors()).length;

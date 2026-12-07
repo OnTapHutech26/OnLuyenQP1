@@ -16,7 +16,12 @@
   function animate(el,frames,duration=450,curve='ios'){
     if(!motion()||!el.animate)return Promise.resolve();
     el.classList.add('ios-moving');
-    const a=el.animate(frames,{duration,easing:ease(curve),fill:'both'});
+    let resolved=frames;
+    if(curve==='spring'&&frames.length===2&&frames.every(f=>f.transform)){
+      const from=new DOMMatrix(frames[0].transform==='none'?undefined:frames[0].transform),to=new DOMMatrix(frames[1].transform==='none'?undefined:frames[1].transform);
+      resolved=ElasticPhysics.samples(duration).map(({offset,value:p})=>({offset,transform:`matrix(${['a','b','c','d','e','f'].map(k=>from[k]+(to[k]-from[k])*p).join(',')})`,opacity:frames[0].opacity===undefined?1:clamp(Number(frames[0].opacity)+(Number(frames[1].opacity??1)-Number(frames[0].opacity))*p,0,1)}));
+    }
+    const a=el.animate(resolved,{duration,easing:curve==='spring'?'linear':ease(curve),fill:'both'});
     let set=moving.get(el);if(!set)moving.set(el,set=new Set());set.add(a);
     return a.finished.catch(()=>{}).finally(()=>{
       a.cancel();set.delete(a);if(!set.size){moving.delete(el);el.classList.remove('ios-moving');}
@@ -162,11 +167,15 @@
     const scale=Math.max(origin.width/w,origin.height/h,.001);
     const x=Math.max(0,(w-origin.width/scale)/2),y=Math.max(0,(h-origin.height/scale)/2);
     const dx=origin.left+origin.width/2-r.left-w/2,dy=origin.top+origin.height/2-r.top-h/2;
-    const small={transform:`translate(${dx}px,${dy}px) scale(${scale})`,clipPath:`inset(${y}px ${x}px round ${Math.min(22,origin.width/4)/scale}px)`,opacity:1};
-    const full={transform:'translate(0px,0px) scale(1)',clipPath:'inset(0px round 27px)',opacity:1};
+    const smallScale=scale,smallRadius=Math.min(22,origin.width/4)/scale;
+    const frames=ElasticPhysics.samples(duration,closing?.9:.76).map(({offset,value:p})=>{
+      const t=closing?1-p:p,c=clamp(t,0,1),k=1-t;
+      return {offset,transform:`translate(${dx*k}px,${dy*k}px) scale(${smallScale+(1-smallScale)*t})`,clipPath:`inset(${y*(1-c)}px ${x*(1-c)}px round ${smallRadius+(27-smallRadius)*c}px)`,opacity:closing?clamp(1-Math.max(0,p-.72)/.28,0,1):1};
+    });
     el.style.transformOrigin='center center';
-    return animate(el,closing?[full,{...small,opacity:.05}]:[small,full],duration);
+    return animate(el,frames,duration,'spring');
   }
+
   switchScreen=function(target,forward){
     if(!target||target===activeScreen)return;
     const id=++navToken;cancelNavigation();
@@ -211,7 +220,7 @@
     }
     if(sheetDrag){
       const dy=sheetDrag.dy;
-      const y=dy>=0?dy*.9:dy*.5/(1+Math.abs(dy)/150);
+      const y=dy>=0?ElasticPhysics.rubber(dy,320):-ElasticPhysics.rubber(-dy,85);
       sheet.style.transform=`translateY(${y}px)`;
       const exposure=clamp(1-Math.max(0,y)/Math.max(1,sheet.clientHeight),0,1);
       deck.style.transform=`scale(${1-.06*exposure})`;
@@ -223,7 +232,7 @@
     if(body.classList.contains('question-nav-open'))return;
     if(!e.isPrimary||(e.pointerType==='mouse'&&e.button!==0))return;
     if(!modal.hidden){
-      if(modal.classList.contains('ios-subject-panel'))return;
+
       const box=sheet.getBoundingClientRect(),handleHit=!!e.target.closest('.ios-sheet-handle');
       const headerHit=sheet.contains(e.target)&&e.clientY<box.top+130&&!e.target.closest('button,input,select,a,textarea')&&sheet.scrollTop<=0;
       if(closing||!handleHit&&!headerHit)return;
@@ -263,8 +272,8 @@
       else{
         const from=getComputedStyle(sheet).transform,back=getComputedStyle(deck).transform;
         cleanSheetTransform();
-        animate(sheet,[{transform:from},{transform:'translateY(0)'}],300,'spring');
-        animate(deck,[{transform:back},{transform:'scale(.94)'}],300,'spring');
+        animate(sheet,[{transform:from},{transform:'translateY(0)'}],560,'spring');
+        animate(deck,[{transform:back},{transform:'scale(.97)'}],560,'spring');
       }
       e.stopImmediatePropagation();return;
     }
@@ -304,7 +313,7 @@
   },{passive:false});
 
 
-  function cancelSpring(){++transitionToken;transitionLocked=false;touchStart=null;clearTimeout(wheelTimer);}
+  function cancelSpring(){window.cancelCoverflowAnimation?.();++transitionToken;transitionLocked=false;touchStart=null;clearTimeout(wheelTimer);}
   function preferencesChanged(){
     if(motion())return;cancelAnimations();if(edge)resetEdge();
     if(closing)closeImmediately();

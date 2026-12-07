@@ -12,7 +12,8 @@ LẦN CẬP NHẬT NÀY
 Trong GitHub, chọn Settings → Pages → Build and deployment → Source: GitHub Actions.
 Chỉ thiết lập một lần. Sau khi lưu thay đổi, đợi tác vụ Pages chạy xong rồi mở lại web.
 Nếu repository đã có tác vụ xuất bản Pages riêng, dùng tác vụ trong bộ này thay cho tác vụ cũ để tránh hai lần xuất bản cạnh tranh.
-Gói này đã chứa môn Lý sinh, riêng Điện – điện sinh học, 150 câu. Không khôi phục ngân hàng cũ bạn đã xóa.
+Gói này chỉ chứa Kinh tế chính trị Mác – Lênin: đủ 233 câu đã tổng hợp. Trong đó 230 câu có đáp án dùng chấm điểm; 3 câu nguồn bị trùng phương án hoặc thiếu ngữ cảnh được giữ nguyên trong mục Câu cần đối chiếu. Không còn môn hoặc ngân hàng Lý sinh trong gói.
+Đáp án có nguồn riêng: khóa LMS đã quan sát; đối chiếu giáo trình; đối chiếu bổ sung. Hai câu khóa LMS khác kết luận đối chiếu giáo trình có ghi rõ trong giải thích; điểm trên web theo khóa LMS. 27 câu kiểm tra được đối chiếu bổ sung theo nội dung; không gắn nhãn đã xác nhận khóa chấm LMS.
 
 TỪ LẦN SAU
 1. Lấy file ngân hàng đã được soạn theo định dạng này.
@@ -58,7 +59,7 @@ CÁC CHỨC NĂNG GIỮ LẠI
 
 XEM TRÊN MÁY
 Nếu có Node.js 18 trở lên, chạy Mo_web.command hoặc node scripts/serve.cjs.
-Mở địa chỉ được in ra (mặc định http://127.0.0.1:8816/).
+Mở địa chỉ được in ra (mặc định http://127.0.0.1:8817/).
 Không nhấp đúp index.html để kiểm tra tải JSON riêng qua file://.
 Xem mẫu cấu trúc ngân hàng ở templates/ngan_hang_mau.json.example. File mẫu không được nhận như một môn chính thức.
 
@@ -66,3 +67,10 @@ Xem mẫu cấu trúc ngân hàng ở templates/ngan_hang_mau.json.example. File
 Tải một file JSON lên repository không có bộ web/tác vụ trên, hoặc để file bên ngoài banks, thì web không thể tự biết file đó.
 Phải chờ bản xuất bản GitHub Pages mới thành công; chỉ upload mà chưa lưu thay đổi/chưa chạy xong thì chưa thấy cập nhật.
 Nếu ngân hàng sai cấu trúc hoặc trùng mã môn, tác vụ báo lỗi tên file và giữ bản web đang xuất bản trước đó.
+
+CHUYỂN ĐỘNG MỚI
+Kéo dọc trên thẻ câu hỏi: thẻ bám tay, xét cả quãng kéo và vận tốc khi thả. Đầu/cuối dãy có lực cản và nảy về. Có thể kéo tiếp giữa lúc thẻ đang nảy. Bảng chọn môn kéo nhẹ ở thanh nhỏ phía trên rồi thả để cảm nhận lực đàn hồi; kéo đủ xa xuống dưới để đóng. Nút và thẻ nhấn xuống rồi nảy nhẹ khi thả.
+Hiệu ứng trang chủ luôn bật; nút hiệu ứng chỉ áp dụng khi làm bài. Tùy chọn giảm chuyển động của thiết bị vẫn được tôn trọng.
+
+SỬA KHỰNG KHI LƯỚT
+Thẻ xem trước và thẻ đang làm dùng cùng kích thước chữ, chiều rộng, khoảng cách. Khi đổi vai trò chỉ chuyển vị trí và độ thu phóng, không sắp chữ lại. Mỗi thẻ tự vừa vùng làm bài theo chiều cao của chính nó. Cụm sự kiện quán tính của trackpad chỉ được nhận như một thao tác; không khởi động lại chuyển động giữa chừng. Có thể bắt thẻ đang nảy để kéo tiếp.

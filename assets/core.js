@@ -268,34 +268,34 @@ let wheelAccum=0;
 let wheelTimer=null;
 let gestureProgress=0;
 let wheelCooldownUntil=0;
+let coverflowValue=0,coverflowVelocity=0,coverflowRaf=0;
+let wheelLastTime=0,wheelStreamCommitted=false,wheelPendingDirection=0;
+window.cancelCoverflowAnimation=()=>{cancelAnimationFrame(coverflowRaf);coverflowRaf=0;wheelPendingDirection=0;wheelStreamCommitted=false;wheelLastTime=0;};
+function quizMotionEnabled(){return document.documentElement.dataset.effects!=='off'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;}
 function applyCoverflow(progress,settling=false) {
+  coverflowValue=progress;
   const stage=questionStage;
   if(!stage)return;
   stage.classList.toggle('is-dragging',!settling);
   stage.classList.toggle('is-settling',settling);
-  const maxCardHeight=Number(stage.dataset.cardHeight)||300;
-  const stageHeight=Math.max(1,stage.clientHeight);
-  const maxCardWidth=Number(stage.dataset.cardWidth)||stage.clientWidth*.94;
-  const sideGutter=stage.clientWidth<600?12:28;
-  const fitScale=Math.min(1,stageHeight*.86/(maxCardHeight*1.16),Math.max(1,stage.clientWidth-2*sideGutter)/(maxCardWidth*1.16));
-  const slot=Math.max(64,stageHeight/2-maxCardHeight*fitScale*.43-12);
+  const stageHeight=Math.max(1,stage.clientHeight),stageWidth=stage.clientWidth;
+  const sideGutter=stageWidth<600?12:28,slot=Math.max(110,stageHeight*.43);
   stage.querySelectorAll('.coverflow-card').forEach(card=>{
     const cardIndex=Number(card.dataset.questionIndex);
     const relative=cardIndex-activeQuestionIndex-progress;
     const distance=Math.abs(relative);
-    const scale=(distance<=1?1.16-.44*distance:Math.max(.42,.72-.27*(distance-1)))*fitScale;
+    // Fit each card independently. Recycling an off-screen card must never resize
+    // the active card at the end of a swipe.
+    const naturalHeight=Number(card.dataset.naturalHeight)||300,naturalWidth=Number(card.dataset.naturalWidth)||stageWidth*.9;
+    const fitScale=Math.min(1,stageHeight*.86/(naturalHeight*1.08),Math.max(1,stageWidth-2*sideGutter)/(naturalWidth*1.08));
+    const scale=(distance<=1?1.08-.4*distance:Math.max(.4,.68-.26*(distance-1)))*fitScale;
     const opacity=distance<=1?1-.3*distance:Math.max(0,.7-.75*(distance-1));
-    const focus=Math.max(0,1-distance);
-    const target=card.classList.contains('answered')?[70,163,2]:[120,217,87];
-    const channel=(start,end)=>Math.round(start+(end-start)*focus);
-    card.style.borderColor=`rgb(${channel(216,target[0])},${channel(216,target[1])},${channel(216,target[2])})`;
-    card.style.boxShadow=`0 ${4+6*focus}px 0 rgba(223,244,213,${focus}),0 ${22*focus}px ${44*focus}px rgba(45,117,23,${.18*focus})`;
     const y=relative*slot;
     const rotate=Math.max(-18,Math.min(18,relative*9));
-    card.style.transform=`translate3d(-50%,calc(-50% + ${y}px),0) perspective(900px) rotateX(${rotate}deg) scale(${scale})`;
+    card.style.transform=`translate3d(-50%,calc(-50% + ${y}px),0) scale(${scale})`;
     card.style.opacity=String(opacity);
     card.style.zIndex=String(Math.round(20-distance*4)+(relative>0?1:0));
-    card.style.filter=distance<.5?'blur(0)':`blur(${Math.min(1.4,(distance-.5)*.6)}px)`;
+
     card.style.pointerEvents=distance<1.55?'auto':'none';
   });
 }
@@ -303,25 +303,42 @@ function layoutCoverflowStage() {
   const stage=questionStage;
   const currentCard=stage?.querySelector('.current-question-card');
   if(!stage||!currentCard)return;
-  const maxCardHeight=Math.max(...Array.from(stage.querySelectorAll('.coverflow-card:not(.preview-empty)'),card=>card.offsetHeight),currentCard.offsetHeight);
-  stage.dataset.cardHeight=String(maxCardHeight);
-  stage.dataset.cardWidth=String(Math.max(...Array.from(stage.querySelectorAll('.coverflow-card:not(.preview-empty)'),card=>card.offsetWidth),currentCard.offsetWidth));
+  stage.querySelectorAll('.coverflow-card').forEach(card=>{
+    if(card.classList.contains('preview-empty'))return;
+    card.dataset.naturalHeight=String(card.offsetHeight);card.dataset.naturalWidth=String(card.offsetWidth);
+  });
   stage.style.removeProperty('height');
-  applyCoverflow(0,false);
-  requestAnimationFrame(()=>stage.classList.remove('is-dragging'));
+  applyCoverflow(transitionLocked||touchStart?coverflowValue:0,transitionLocked);
+  if(!transitionLocked&&!touchStart)requestAnimationFrame(()=>stage.classList.remove('is-dragging'));
+
 }
-function settleCoverflow(direction,progress) {
+function settleCoverflow(direction,progress=coverflowValue) {
+  cancelAnimationFrame(coverflowRaf);
   const canMove=direction!==0&&activeQuestionIndex+direction>=0&&activeQuestionIndex+direction<questionQueue.length;
   if(canMove&&typeof stopQuestionAudio==='function')stopQuestionAudio();
-  const token=++transitionToken;
+  const token=++transitionToken,target=canMove?direction:0;
   transitionLocked=true;
-  applyCoverflow(canMove?direction:0,true);
-  setTimeout(()=>{
+  let position=Number.isFinite(progress)?progress:coverflowValue,velocity=coverflowVelocity,last=0,elapsed=0;
+  function finish(){
+    coverflowRaf=0;coverflowVelocity=0;
     if(token!==transitionToken)return;
-    if(canMove){activeQuestionIndex+=direction;rebaseCoverflow(direction);updateDashboard();layoutCoverflowStage();}
-    else {applyCoverflow(0,false);requestAnimationFrame(()=>questionStage?.classList.remove('is-dragging'));}
-    transitionLocked=false;
-  },390);
+    if(canMove){activeQuestionIndex+=direction;rebaseCoverflow(direction);updateDashboard();}
+    else applyCoverflow(0,false);
+    transitionLocked=false;questionStage?.classList.remove('is-dragging','is-settling');
+    const pending=wheelPendingDirection;wheelPendingDirection=0;if(pending)settleCoverflow(pending,0);
+  }
+  if(!quizMotionEnabled()){applyCoverflow(target,false);finish();return;}
+  questionStage?.classList.add('is-settling');
+  function frame(now){
+    if(token!==transitionToken){coverflowRaf=0;return;}
+    if(!quizMotionEnabled()){applyCoverflow(target,false);finish();return;}
+    const dt=Math.min(.032,last?(now-last)/1000:1/60);last=now;elapsed+=dt;
+    const state=ElasticPhysics.step(position,velocity,target,dt,420,36);position=state.position;velocity=state.velocity;
+    coverflowVelocity=velocity;applyCoverflow(position,true);
+    if(elapsed>.65||(Math.abs(target-position)<.003&&Math.abs(velocity)<.04)){applyCoverflow(target,true);finish();}
+    else coverflowRaf=requestAnimationFrame(frame);
+  }
+  coverflowRaf=requestAnimationFrame(frame);
 }
 function updateCardRoles() {
   if(!questionStage)return;
@@ -342,7 +359,7 @@ function rebaseCoverflow(direction) {
   const recycledIndex=activeQuestionIndex-3*direction;
   const incomingIndex=activeQuestionIndex+2*direction;
   const recycled=Array.from(questionStage.querySelectorAll('.coverflow-card')).find(card=>Number(card.dataset.questionIndex)===recycledIndex);
-  if(recycled)recycled.replaceWith(createQuestionPreview(questionQueue[incomingIndex],incomingIndex));
+  if(recycled){const incoming=createQuestionPreview(questionQueue[incomingIndex],incomingIndex);recycled.replaceWith(incoming);incoming.dataset.naturalHeight=String(incoming.offsetHeight);incoming.dataset.naturalWidth=String(incoming.offsetWidth);}
   updateCardRoles();
   applyCoverflow(0,false);
   requestAnimationFrame(()=>questionStage?.classList.remove('is-dragging'));
@@ -360,7 +377,7 @@ function createQuestionCard(q,qIndex,focused=true) {
   shuffled.forEach(({opt,originalIndex}, displayIndex)=>{
     const btn=document.createElement('button');btn.type='button';btn.dataset.questionId=q.id;btn.dataset.optionIndex=String(originalIndex);btn.tabIndex=focused?0:-1;btn.setAttribute('aria-disabled',String(answered));btn.className='option';
     const letter=document.createElement('span'); letter.className='choice-letter'; letter.textContent='ABCD'[displayIndex]||String(displayIndex+1);
-    const copy=document.createElement('span'); copy.className='option-copy'; copy.textContent=opt.text.replace(/^[A-E]\.\s*/, '').replace(/^[A-E]\s*[.)、]\s*/, ''); btn.append(letter,copy);
+    const copy=document.createElement('span'); copy.className='option-copy'; let displayText=opt.text;if(q.optionReferences?.[originalIndex])displayText=displayText.replace(/\b[A-D]\b/g,letter=>'ABCD'[shuffled.findIndex(item=>item.originalIndex==='ABCD'.indexOf(letter))]||letter);copy.textContent=displayText.replace(/^[A-E]\.\s*/, '').replace(/^[A-E]\s*[.)、]\s*/, ''); btn.append(letter,copy);
     if(answered&&originalIndex===q.answerIndex) btn.classList.add('correct');
     if(answered&&originalIndex===chosen&&!right) btn.classList.add('incorrect');
     if(answered&&originalIndex===chosen) btn.classList.add('selected');
@@ -431,55 +448,75 @@ quiz.addEventListener('click', event => {
   const score=document.querySelector('.score');if(score){score.classList.remove('bump');void score.offsetWidth;score.classList.add('bump');}
 });
 quiz.addEventListener('pointerdown', event => {
-  if((event.pointerType==='mouse'&&event.button!==0)||transitionLocked||touchStart||!event.target.closest('.coverflow-card'))return;
+  if((event.pointerType==='mouse'&&event.button!==0)||touchStart||!event.target.closest('.coverflow-card'))return;
+  cancelAnimationFrame(coverflowRaf);coverflowRaf=0;wheelPendingDirection=0;wheelLastTime=0;++transitionToken;
+  // Grabbing the incoming card during the tail of a spring continues from the
+  // same pixels, with the new card as the origin for the next swipe.
+  if(transitionLocked&&Math.abs(coverflowValue)>.5){
+    const direction=Math.sign(coverflowValue),next=activeQuestionIndex+direction;
+    if(next>=0&&next<questionQueue.length){const remaining=coverflowValue-direction;activeQuestionIndex=next;rebaseCoverflow(direction);applyCoverflow(remaining,false);updateDashboard();}
+  }
+  transitionLocked=false;
   clearTimeout(wheelTimer);wheelTimer=null;wheelAccum=0;
   const stage=event.target.closest('.question-stage');
-  touchStart={pointerId:event.pointerId,x:event.clientX,y:event.clientY,stage};gestureProgress=0;
-  applyCoverflow(0,false);
+  touchStart={pointerId:event.pointerId,x:event.clientX,y:event.clientY,stage,start:coverflowValue,last:coverflowValue,time:performance.now(),velocity:0,moved:false};
+  gestureProgress=coverflowValue;
 });
 quiz.addEventListener('pointermove', event => {
-  if(!touchStart||event.pointerId!==touchStart.pointerId||transitionLocked)return;
-  const dx=event.clientX-touchStart.x,dy=event.clientY-touchStart.y;
-  if(Math.abs(dy)<4||Math.abs(dx)>Math.abs(dy)*1.25)return;
-  const travel=Math.max(120,touchStart.stage.clientHeight*.42);
-  let progress=Math.max(-1,Math.min(1,-dy/travel));
-  if(activeQuestionIndex===questionQueue.length-1)progress=Math.min(0,progress);
-  if(activeQuestionIndex===0)progress=Math.max(0,progress);
-  gestureProgress=progress;applyCoverflow(progress,false);
-});
-window.addEventListener('pointerup', event => {
   if(!touchStart||event.pointerId!==touchStart.pointerId)return;
-  const dx=event.clientX-touchStart.x,dy=event.clientY-touchStart.y;touchStart=null;
-  if(Math.abs(dy)>=82&&Math.abs(dy)>Math.abs(dx)*1.25){
-    const direction=dy<0?1:-1;
-    suppressClickUntil=Date.now()+500;
-    settleCoverflow(activeQuestionIndex+direction>=0&&activeQuestionIndex+direction<questionQueue.length?direction:0,gestureProgress);
-  }else if(Math.abs(dy)>12){suppressClickUntil=Date.now()+500;settleCoverflow(0,gestureProgress);}
+  const g=touchStart,dx=event.clientX-g.x,dy=event.clientY-g.y;
+  if(!g.moved&&(Math.abs(dy)<7||Math.abs(dx)>Math.abs(dy)*1.25))return;
+  if(!g.moved){g.moved=true;try{g.stage.setPointerCapture(event.pointerId);}catch{}}
+  event.preventDefault();
+  const travel=Math.max(120,g.stage.clientHeight*.42);
+  let progress=g.start-dy/travel;
+  if(activeQuestionIndex===0&&progress<0)progress=ElasticPhysics.rubber(progress,.24);
+  else if(activeQuestionIndex===questionQueue.length-1&&progress>0)progress=ElasticPhysics.rubber(progress,.24);
+  else if(Math.abs(progress)>1)progress=Math.sign(progress)*(1+ElasticPhysics.rubber(Math.abs(progress)-1,.15));
+  const now=performance.now(),dt=Math.max(.008,(now-g.time)/1000);
+  g.velocity=g.velocity*.35+(progress-g.last)/dt*.65;g.time=now;g.last=progress;
+  gestureProgress=progress;coverflowVelocity=g.velocity;applyCoverflow(progress,false);
+},{passive:false});
+function releaseQuizPointer(event,cancelled=false){
+  if(!touchStart||event.pointerId!==touchStart.pointerId)return;
+  const g=touchStart;touchStart=null;
+  try{if(g.stage.hasPointerCapture(event.pointerId))g.stage.releasePointerCapture(event.pointerId);}catch{}
+  const velocity=performance.now()-g.time<90?g.velocity:0,projected=gestureProgress+velocity*.12;
+  if(g.moved){
+    suppressClickUntil=Date.now()+400;
+    const direction=!cancelled&&Math.abs(projected)>.3?Math.sign(projected):0;
+    coverflowVelocity=Math.max(-3,Math.min(3,velocity));settleCoverflow(direction,gestureProgress);
+  }else if(Math.abs(coverflowValue)>.001){coverflowVelocity=0;settleCoverflow(Math.abs(coverflowValue)>.5?Math.sign(coverflowValue):0,coverflowValue);}
   else questionStage?.classList.remove('is-dragging');
   gestureProgress=0;
-});
-window.addEventListener('pointercancel',event=>{if(touchStart&&event.pointerId===touchStart.pointerId){touchStart=null;gestureProgress=0;settleCoverflow(0,0);}});
+}
+window.addEventListener('pointerup',e=>releaseQuizPointer(e));
+window.addEventListener('pointercancel',e=>releaseQuizPointer(e,true));
+window.addEventListener('lostpointercapture',e=>{if(touchStart?.pointerId===e.pointerId)releaseQuizPointer(e,true);});
 quiz.addEventListener('wheel', event => {
-  if(!event.target.closest('.question-stage')||Math.abs(event.deltaX)>Math.abs(event.deltaY))return;
-  if(Math.abs(event.deltaY)<1)return;
-  event.preventDefault();
-  clearTimeout(wheelTimer);
-  if(transitionLocked||touchStart||Date.now()<wheelCooldownUntil)return;
-  const multiplier=event.deltaMode===1?32:event.deltaMode===2?(questionStage?.clientHeight||500):1;
-  wheelAccum=Math.max(-160,Math.min(160,wheelAccum+event.deltaY*multiplier));
-  const progress=wheelAccum>0?.18:-.18;
-  if(Math.abs(wheelAccum)>=24)applyCoverflow(progress,false);
-  wheelTimer=setTimeout(()=>{
-    const amount=wheelAccum;wheelAccum=0;
-    if(transitionLocked||touchStart)return;
-    if(Math.abs(amount)>=24){
-      const direction=amount>0?1:-1;
-      wheelCooldownUntil=Date.now()+760;
-      settleCoverflow(activeQuestionIndex+direction>=0&&activeQuestionIndex+direction<questionQueue.length?direction:0,progress);
-    }else settleCoverflow(0,0);
-  },145);
+  if(!event.target.closest('.question-stage')||Math.abs(event.deltaX)>Math.abs(event.deltaY)||Math.abs(event.deltaY)<.5)return;
+  event.preventDefault();if(touchStart)return;
+  const now=performance.now();
+  if(now-wheelLastTime>170){wheelAccum=0;wheelStreamCommitted=false;}
+  wheelLastTime=now;clearTimeout(wheelTimer);
+  // Momentum events belong to the same gesture. Do not restart the spring for
+  // each trackpad tick, or pull the moving card back toward its starting point.
+  if(wheelStreamCommitted)return;
+  const multiplier=event.deltaMode===1?24:event.deltaMode===2?(questionStage?.clientHeight||500):1;
+  wheelAccum=Math.max(-140,Math.min(140,wheelAccum+event.deltaY*multiplier));
+  const direction=Math.sign(wheelAccum),blocked=activeQuestionIndex===0&&direction<0||activeQuestionIndex===questionQueue.length-1&&direction>0;
+  if(Math.abs(wheelAccum)>=18){
+    wheelStreamCommitted=true;wheelAccum=0;
+    if(transitionLocked){if(!blocked)wheelPendingDirection=direction;return;}
+    coverflowVelocity=blocked?0:direction*.8;settleCoverflow(blocked?0:direction,coverflowValue);return;
+  }
+  if(transitionLocked)return;
+  const progress=blocked?ElasticPhysics.rubber(wheelAccum/260,.18):wheelAccum/220;
+  applyCoverflow(progress,false);
+  wheelTimer=setTimeout(()=>{wheelAccum=0;if(!touchStart&&!transitionLocked){coverflowVelocity=0;settleCoverflow(0,coverflowValue);}},110);
 },{passive:false});
 window.addEventListener('resize',()=>{if(!transitionLocked&&activeScreen===studyScreen&&!studyScreen.hidden)layoutCoverflowStage();},{passive:true});
+document.fonts?.ready.then(()=>{if(activeScreen===studyScreen&&!studyScreen.hidden)layoutCoverflowStage();});
 bankSelect.addEventListener('change',()=>{if(selectedSubject!=='qp')return;LESSONS=qpLessonsForBank();populateLessons();refreshBeginButton();});
 scopeSelect.addEventListener('change',refreshBeginButton);
 practiceMode.addEventListener('click',()=>setMode('practice'));

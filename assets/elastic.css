@@ -1,0 +1,34 @@
+/* Final interaction layer: transform/opacity only, while preserving quiz gestures. */
+:root{--ease-spring:cubic-bezier(.22,1.22,.36,1)}
+html[data-ios-motion] .coverflow-card,html[data-ios-motion] .question-stage.is-settling .coverflow-card{transition:none!important;filter:none!important;transform-style:flat}
+/* Preview and active are the SAME layout. Only compositor transforms change.
+   Changing text size or width on promotion would force a visible reflow. */
+body.is-studying .coverflow-card.question-card{width:min(94%,840px)!important;padding:clamp(15px,2.2vh,23px)!important;border-width:1px!important;border-radius:28px!important}
+body.is-studying .coverflow-card.question-card .question-text{font-size:clamp(17px,2.25vh,20px)!important;line-height:1.45!important;margin:0 0 14px!important;font-weight:750!important}
+body.is-studying .coverflow-card.question-card .question-meta{font-size:12px!important;line-height:1.4!important;margin-bottom:8px!important}
+body.is-studying .coverflow-card.question-card .options{gap:8px!important}
+body.is-studying .coverflow-card.question-card .option{padding:10px 11px!important;font-size:clamp(14px,1.8vh,16px)!important;font-weight:500!important;line-height:1.5!important;border-width:1px!important;border-radius:16px!important;gap:9px!important}
+body.is-studying .coverflow-card.question-card .choice-letter{width:32px!important;height:32px!important;min-width:32px!important;font-size:13px!important;line-height:1!important;margin-top:0!important;border:0!important;border-radius:10px!important}
+.coverflow-card.question-card{border:1px solid var(--line)!important;box-shadow:0 10px 30px -18px rgba(30,35,75,.2)!important}
+.coverflow-card.current-question-card{border-color:rgba(117,107,255,.46)!important;box-shadow:0 16px 50px -25px rgba(50,42,130,.28),0 0 0 1px rgba(115,100,255,.1)!important}
+.coverflow-card.current-question-card.answered{border-color:rgba(67,176,145,.5)!important}
+#homeModal .ios-sheet-handle{display:block;width:80px;height:18px;min-height:18px;margin:-12px auto 5px;padding:0;touch-action:none}
+#homeModal .home-modal-card{overscroll-behavior:contain}
+.bank-references{margin-top:20px;text-align:left;font-size:14px;line-height:1.65;color:var(--text,var(--tx));border-top:1px solid var(--line);padding-top:14px}
+.bank-references summary{cursor:pointer;font-weight:700;color:var(--muted,var(--mu))}
+.bank-references>p{color:var(--muted,var(--mu))}
+.bank-references article{padding:16px 0;border-top:1px solid var(--line)}
+.bank-references h3{font-size:15px;line-height:1.6;margin:0 0 8px}
+.bank-references p{margin:6px 0}
+.bank-references .reference-note{padding:10px 12px;border-radius:12px;background:rgba(145,130,80,.09);color:var(--muted,var(--mu))}
+html .home-tile,html .generic-mode,html .button,html .mm-btn,html .study-dock-item,html .question-nav-trigger{-webkit-tap-highlight-color:transparent}
+html .spring-press{transition:scale 90ms ease-out!important;scale:.965}
+html[data-ios-motion] .home-tile.spring-press{scale:.97}
+html[data-ios-motion] .option.spring-press{scale:.975}
+html[data-ios-motion] :is(.home-tile,.generic-mode,.button,.mm-btn,.option,.back-button):active{transform:none;scale:.975}
+.generic-mode-copy small{font-size:13px}
+.generic-mode-copy strong{font-size:16px}
+[data-theme=dark] .coverflow-card.current-question-card{box-shadow:0 18px 50px -20px rgba(0,0,0,.6),0 0 0 1px rgba(150,140,255,.12)!important}
+@media(max-width:420px){.generic-mode-copy small{font-size:12px}.generic-mode-copy strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html .spring-press{scale:1!important;transition:none!important}}
+html[data-effects=off] #studyScreen .spring-press{scale:1!important;transition:none!important}

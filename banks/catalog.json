@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T16:22:21.235Z",
+  "generatedAt": "2026-12-07T01:24:21.292Z",
   "banks": [
     {
-      "id": "ly_sinh",
-      "title": "Lý sinh",
-      "file": "banks/ly_sinh_dien_sinh_hoc.json",
-      "questionCount": 150,
-      "sha256": "d4a175df12e302d8237ac08071b54488b87542211fe260f5bbae1c2de22533ee"
+      "id": "ktct",
+      "title": "Kinh tế chính trị Mác – Lênin",
+      "file": "banks/kinh_te_chinh_tri.json",
+      "questionCount": 230,
+      "sha256": "797a3eb1e351762bf54e326e07fbd68cf05f19b18d4ca05c7f1c387ad07956bf"
     }
   ]
 }
