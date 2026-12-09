@@ -10,20 +10,26 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kiểm tra ngân hàng và tự tạo danh sách môn
+        run: node scripts/build.cjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
   publish:
+    needs: build
     if: github.event_name == 'workflow_dispatch' || github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - name: Kiểm tra ngân hàng và tự tạo danh sách môn
-        run: node scripts/build.cjs
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
       - name: Cập nhật GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
