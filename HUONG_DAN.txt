@@ -69,7 +69,7 @@ Phải chờ bản xuất bản GitHub Pages mới thành công; chỉ upload m�
 Nếu ngân hàng sai cấu trúc hoặc trùng mã môn, tác vụ báo lỗi tên file và giữ bản web đang xuất bản trước đó.
 
 CHUYỂN ĐỘNG MỚI
-Kéo dọc trên thẻ câu hỏi: thẻ bám tay, xét cả quãng kéo và vận tốc khi thả. Đầu/cuối dãy có lực cản và nảy về. Có thể kéo tiếp giữa lúc thẻ đang nảy. Bảng chọn môn kéo nhẹ ở thanh nhỏ phía trên rồi thả để cảm nhận lực đàn hồi; kéo đủ xa xuống dưới để đóng. Nút và thẻ nhấn xuống rồi nảy nhẹ khi thả.
+Kéo dọc trên thẻ câu hỏi: vuốt xuống để sang câu kế, vuốt lên để về câu trước; thẻ bám tay, xét cả quãng kéo và vận tốc khi thả. Đầu/cuối dãy có lực cản và nảy về. Vuốt ngang từ mép trái để quay lại. Có thể kéo tiếp giữa lúc thẻ đang nảy. Bảng chọn môn kéo nhẹ ở thanh nhỏ phía trên rồi thả để cảm nhận lực đàn hồi; kéo đủ xa xuống dưới để đóng. Nút và thẻ nhấn xuống rồi nảy nhẹ khi thả.
 Hiệu ứng trang chủ luôn bật; nút hiệu ứng chỉ áp dụng khi làm bài. Tùy chọn giảm chuyển động của thiết bị vẫn được tôn trọng.
 
 SỬA KHỰNG KHI LƯỚT
