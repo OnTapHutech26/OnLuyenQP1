@@ -244,7 +244,8 @@
     cancelSpring();
     ++navToken;cancelNavigation();
     edge={id:e.pointerId,startX:e.clientX,startY:e.clientY,x:0,width:Math.max(1,deck.clientWidth),axis:'pending',samples:[[e.clientX,performance.now()]]};
-    study.setPointerCapture(e.pointerId);e.stopImmediatePropagation();
+    // Wait for the gesture direction before claiming it. Vertical swipes near
+    // the left edge still belong to the question carousel.
   },true);
   document.addEventListener('pointermove',e=>{
     if(sheetDrag?.id===e.pointerId){
@@ -259,6 +260,9 @@
       if(dx<8||dx<Math.abs(dy)*1.2)return;
       edge.axis='x';home.hidden=false;home.inert=true;home.classList.add('ios-back-preview');
       study.classList.add('ios-edge-dragging','ios-moving');
+      // The horizontal edge gesture now owns this pointer; clear the pending
+      // question swipe before swallowing its pointerup.
+      window.cancelQuestionSwipe?.(e.pointerId);
     }
     edge.x=clamp(dx,0,edge.width);edge.samples.push([e.clientX,t]);edge.samples=edge.samples.filter(s=>t-s[1]<120);
     queueGesture();e.preventDefault();e.stopImmediatePropagation();
@@ -294,7 +298,7 @@
       clickBlockedUntil=block;
       if(edgeSnapshot){edgeSnapshot=null;animate(study,[{transform:`translateX(${x*.12}px) scale(${1-.05*p})`},{transform:'translateX(0)'}],300,'spring');}
     }else if(g.axis==='x')animate(study,[{transform:`translateX(${x*.12}px) scale(${1-.05*p})`},{transform:'translateX(0)'}],300,'spring');
-    e.stopImmediatePropagation();
+    if(g.axis==='x')e.stopImmediatePropagation();
   }
   document.addEventListener('pointerup',e=>endGesture(e),true);
   document.addEventListener('pointercancel',e=>endGesture(e,true),true);
