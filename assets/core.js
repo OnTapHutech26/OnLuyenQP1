@@ -459,17 +459,22 @@ quiz.addEventListener('pointerdown', event => {
   transitionLocked=false;
   clearTimeout(wheelTimer);wheelTimer=null;wheelAccum=0;
   const stage=event.target.closest('.question-stage');
-  touchStart={pointerId:event.pointerId,x:event.clientX,y:event.clientY,stage,start:coverflowValue,last:coverflowValue,time:performance.now(),velocity:0,moved:false};
+  // Capture on the original touch target. Transferring capture to the stage after
+  // the drag begins fires lostpointercapture on iOS and cancels the swipe.
+  const captureTarget=event.target;
+  touchStart={pointerId:event.pointerId,x:event.clientX,y:event.clientY,stage,captureTarget,start:coverflowValue,last:coverflowValue,time:performance.now(),velocity:0,moved:false};
+  try{captureTarget.setPointerCapture(event.pointerId);}catch{}
   gestureProgress=coverflowValue;
 });
 quiz.addEventListener('pointermove', event => {
   if(!touchStart||event.pointerId!==touchStart.pointerId)return;
   const g=touchStart,dx=event.clientX-g.x,dy=event.clientY-g.y;
   if(!g.moved&&(Math.abs(dy)<7||Math.abs(dx)>Math.abs(dy)*1.25))return;
-  if(!g.moved){g.moved=true;try{g.stage.setPointerCapture(event.pointerId);}catch{}}
+  if(!g.moved)g.moved=true;
   event.preventDefault();
   const travel=Math.max(120,g.stage.clientHeight*.42);
-  let progress=g.start-dy/travel;
+  // Match vertical scroll direction: dragging down advances; dragging up goes back.
+  let progress=g.start+dy/travel;
   if(activeQuestionIndex===0&&progress<0)progress=ElasticPhysics.rubber(progress,.24);
   else if(activeQuestionIndex===questionQueue.length-1&&progress>0)progress=ElasticPhysics.rubber(progress,.24);
   else if(Math.abs(progress)>1)progress=Math.sign(progress)*(1+ElasticPhysics.rubber(Math.abs(progress)-1,.15));
@@ -480,7 +485,7 @@ quiz.addEventListener('pointermove', event => {
 function releaseQuizPointer(event,cancelled=false){
   if(!touchStart||event.pointerId!==touchStart.pointerId)return;
   const g=touchStart;touchStart=null;
-  try{if(g.stage.hasPointerCapture(event.pointerId))g.stage.releasePointerCapture(event.pointerId);}catch{}
+  try{if(g.captureTarget.hasPointerCapture(event.pointerId))g.captureTarget.releasePointerCapture(event.pointerId);}catch{}
   const velocity=performance.now()-g.time<90?g.velocity:0,projected=gestureProgress+velocity*.12;
   if(g.moved){
     suppressClickUntil=Date.now()+400;
@@ -490,6 +495,12 @@ function releaseQuizPointer(event,cancelled=false){
   else questionStage?.classList.remove('is-dragging');
   gestureProgress=0;
 }
+window.cancelQuestionSwipe=pointerId=>{
+  if(!touchStart||touchStart.pointerId!==pointerId)return;
+  const g=touchStart;touchStart=null;gestureProgress=0;coverflowVelocity=0;
+  try{if(g.captureTarget.hasPointerCapture(pointerId))g.captureTarget.releasePointerCapture(pointerId);}catch{}
+  questionStage?.classList.remove('is-dragging');
+};
 window.addEventListener('pointerup',e=>releaseQuizPointer(e));
 window.addEventListener('pointercancel',e=>releaseQuizPointer(e,true));
 window.addEventListener('lostpointercapture',e=>{if(touchStart?.pointerId===e.pointerId)releaseQuizPointer(e,true);});
