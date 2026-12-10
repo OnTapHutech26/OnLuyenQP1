@@ -473,8 +473,8 @@ quiz.addEventListener('pointermove', event => {
   if(!g.moved)g.moved=true;
   event.preventDefault();
   const travel=Math.max(120,g.stage.clientHeight*.42);
-  // Match vertical scroll direction: dragging down advances; dragging up goes back.
-  let progress=g.start+dy/travel;
+  // Match a vertical feed: dragging up advances; dragging down returns.
+  let progress=g.start-dy/travel;
   if(activeQuestionIndex===0&&progress<0)progress=ElasticPhysics.rubber(progress,.24);
   else if(activeQuestionIndex===questionQueue.length-1&&progress>0)progress=ElasticPhysics.rubber(progress,.24);
   else if(Math.abs(progress)>1)progress=Math.sign(progress)*(1+ElasticPhysics.rubber(Math.abs(progress)-1,.15));
