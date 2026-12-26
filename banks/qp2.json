@@ -1,0 +1,2871 @@
+{
+  "schemaVersion": 2,
+  "subject": {
+    "id": "qp2",
+    "title": "Giáo dục quốc phòng và an ninh – QP2",
+    "subtitle": "Ôn tập theo đề cương NDF109",
+    "icon": "📘",
+    "theme": "green"
+  },
+  "studyModes": [
+    "A",
+    {
+      "code": "B",
+      "questionCount": 20
+    },
+    {
+      "code": "C",
+      "questionCount": 50,
+      "durationMinutes": 60,
+      "balance": "equal",
+      "repeatWrongLimit": 15,
+      "repeatCorrectLimit": 3
+    },
+    "D"
+  ],
+  "topics": [
+    {
+      "id": "bai_1",
+      "title": "Chính trị, quốc phòng và an ninh"
+    },
+    {
+      "id": "bai_2",
+      "title": "Dân tộc và tôn giáo"
+    },
+    {
+      "id": "bai_3",
+      "title": "Pháp luật về bảo vệ môi trường"
+    },
+    {
+      "id": "bai_4",
+      "title": "Pháp luật về trật tự, an toàn giao thông"
+    },
+    {
+      "id": "bai_5",
+      "title": "Pháp luật về bảo vệ con người"
+    },
+    {
+      "id": "bai_6",
+      "title": "An toàn thông tin và không gian mạng"
+    },
+    {
+      "id": "bai_7",
+      "title": "An ninh phi truyền thống"
+    }
+  ],
+  "questions": [
+    {
+      "id": "qp2_001",
+      "topicId": "bai_1",
+      "question": "Bạo loạn lật đổ gồm có những hình thức nào:",
+      "options": [
+        "Bạo loạn chính trị kết hợp với đấu tranh vũ trang và gây rối",
+        "Bạo loạn vũ trang kết hợp với bạo loạn chính trị và gây rối",
+        "Bạo loạn chính trị, bạo loạn vũ trang, kết hợp bạo loạn chính trị với vũ trang",
+        "Bạo loạn chính trị kết hợp với gây rối và vũ trang"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_002",
+      "topicId": "bai_1",
+      "question": "Quan hệ giữa “Diễn biến hoà bình” và bạo loạn lật đổ như thế nào?",
+      "options": [
+        "Diễn biến hoà bình tạo thời cơ cho bạo loạn lật đổ",
+        "Diễn biến hoà bình là nguyên nhân của bạo loạn lật đổ",
+        "Diễn biến hoà bình là quá trình tạo nên những điều kiện, thời cơ cho bạo loạn lật đổ",
+        "Diễn biến hoà bình là quá trình tạo những điều kiện, thời cơ để kẻ thù tiến hành xâm lược"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_003",
+      "topicId": "bai_1",
+      "question": "Đặc điểm gây rối là gì?",
+      "options": [
+        "Diễn ra tự phát do bị các lực lượng quá khích kích động",
+        "Diễn ra bất ngờ, không gian hẹp, thời gian ngắn",
+        "Diễn ra tự phát do các thế lực thù địch kích động",
+        "Diễn ra tự phát do các phần tử chống đối trong xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_004",
+      "topicId": "bai_1",
+      "question": "Địch thường lợi dụng gây rối để làm gì?",
+      "options": [
+        "Địch lợi dụng để tập duyệt âm mưu phá hoại, lật đổ chính quyền",
+        "Địch lợi dụng để gây bạo loạn, gây chiến tranh",
+        "Địch lợi dụng để tập duyệt hoặc mở màn cho bạo loạn lật đổ",
+        "Địch lợi dụng để phá hoại, gây rối, mất trật tự an ninh"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_005",
+      "topicId": "bai_1",
+      "question": "Mục tiêu của các thế lực thù địch thực hiện “Diễn biến hoà bình” chống phá cách mạng Việt Nam",
+      "options": [
+        "Xóa bỏ chế độ xã hội chủ nghĩa, chuyển hoá nước ta theo con đường tư bản chủ nghĩa",
+        "Xoá bỏ sự lãnh đạo của Đảng và buộc ta lệ thuộc vào chúng",
+        "Xoá bỏ vai trò lãnh đạo của Đảng, xoá bỏ chế độ xã hội chủ nghĩa",
+        "Xoá bỏ nhà nước xã hội chủ nghĩa và buộc ta chấp nhận các điều kiện của chúng"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_006",
+      "topicId": "bai_1",
+      "question": "Mục đích thủ đoạn chống phá về kinh tế của các thế lực thù địch đối với nước ta là gì?",
+      "options": [
+        "Chuyển hoá nền kinh tế Việt Nam, gây sức ép chính trị, cấm viện trợ, chuyển giao công nghệ",
+        "Ngăn cảm sự giúp đỡ, viện trợ, chuyển giao công nghệ của các nước để gây sức ép chính trị",
+        "Khích lệ kinh tế nhà nước phát triển trở thành thành phần kinh tế chủ đạo",
+        "Chuyển hoá nền kinh tế Việt Nam theo quỹ đạo kinh tế thị trường tư bản chủ nghĩa"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_007",
+      "topicId": "bai_1",
+      "question": "Một trong những nội dung chống phá về kinh tế của chiến lược “Diễn biến hoà bình”, các thế lực thù địch thực hiện:",
+      "options": [
+        "Xóa bỏ vai trò chủ đạo của thành phần kinh tế Nhà nước",
+        "Khích lệ thành phần kinh tế có vốn đầu tư nước ngoài phát triển, làm xáo trộn các thành phần kinh tế khác",
+        "Khích lệ kinh tế cá thể, tiểu chủ phát triển, làm xáo trộn các thành phần kinh tế",
+        "Khích lệ thành phần kinh tế tập thể Nhà nước phát triển, làm mất vai trò thành phần kinh tư nhân"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_008",
+      "topicId": "bai_1",
+      "question": "Kẻ thù thực hiện thủ đoạn diễn biến hoà bình phá hoại kinh tế của ta nhằm:",
+      "options": [
+        "Đặt ra các điều kiện để kìm hãm các nước đang phát triển",
+        "Đặt ra các điều kiện để thúc đẩy tự do kinh tế và tạo cớ để tiến công quân sự",
+        "Đặt ra các điều kiện và gây sức ép về chính trị",
+        "Đặt ra các điều kiện để can thiệp trực tiếp bằng vũ lực vào nước ta"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_009",
+      "topicId": "bai_1",
+      "question": "Một trong những nội dung kẻ thù thực hiện chống phá ta về chính trị:",
+      "options": [
+        "Phá vỡ khối đại đoàn kết toàn dân của các tổ chức chính trị",
+        "Chia rẽ nội bộ, kích động gây rối loạn các tổ chức trong xã hội",
+        "Cô lập Đảng Cộng sản Việt Nam, Nhà nước xã hội chủ nghĩa với quân đội và nhân dân",
+        "Kích động đòi thực hiện chế độ “đa nguyên chính trị, đa Đảng đối lập”"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_010",
+      "topicId": "bai_1",
+      "question": "Một trong những nội dung chống phá về chính trị trong chiến lược “Diễn biến hoà bình”",
+      "options": [
+        "Đối lập Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh",
+        "Phủ định Chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và đường lối của Đảng",
+        "Đối lập nhiệm vụ kinh tế- xã hội và quốc phòng – an ninh",
+        "Chia rẽ mối quan hệ giữa Đảng với nhân dân và khối đại đoàn kết toàn dân tộc"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_011",
+      "topicId": "bai_1",
+      "question": "Một trong những nội dung chống phá về chính trị trong chiến lược “Diễn biến hoà bình”",
+      "options": [
+        "Phá vỡ hệ thống nguyên tắc tổ chức trong bộ máy Nhà nước ta",
+        "Phá vỡ sự thống nhất của các tổ chức, nhất là tổ chức chính trị",
+        "Phá vỡ sự thống nhất của khối đại đoàn kết toàn dân tộc dưới sự lãnh đạo của Đảng",
+        "Phá vỡ nguyên tắc tổ chức của Đảng, nhất là nguyên tắc tập trung dân chủ"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_012",
+      "topicId": "bai_1",
+      "question": "Chống phá ta về tư tưởng-văn hoá trong chiến lược “diễn biến hoà bình” bạo loạn lật đổ nhằm:",
+      "options": [
+        "Xoá bỏ chủ nghĩa Mác – Lê nin và tư tưởng Hồ Chí Minh",
+        "Phá hoại sự đoàn kết của toàn đảng, toàn quân, toàn dân",
+        "Phá hoại nguyên tắc tập trung dân chủ của Đảng và Nhà nước ta",
+        "Phá hoại, xuyên tạc đường lối đổi mới của Đảng và Nhà nước ta"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_013",
+      "topicId": "bai_1",
+      "question": "Thực hiện thủ đoạn “Diễn biến hoà bình” về văn hoá, kẻ thù tập trung tấn công:",
+      "options": [
+        "Vào truyền thống yêu nước và truyền thống lịch sử của Việt Nam",
+        "Vào cơ sở vật chất và những sản phẩm văn hoá quý báu của dân tộc Việt Nam",
+        "Vào bản sắc văn hoá và giá trị văn hoá của dân tộc Việt Nam",
+        "Vào việc xây dựng các thiết chế và trang thiết bị phục vụ nền văn hoá Việt Nam"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_014",
+      "topicId": "bai_1",
+      "question": "Các thế lực thù địch \"Lợi dụng vấn đề tôn giáo – dân tộc\" để chống phá ta như thế nào?",
+      "options": [
+        "Lợi dụng chính sách bình đẳng, tự do dân chủ của ta",
+        "Lợi dụng chính sách tự do tôn giáo của Đảng, Nhà nước ta để truyền đạo trái phép",
+        "Lợi dụng những sai sót, sơ hở của Đảng và nhà nước ta để vu cáo",
+        "Triệt để lợi dụng, dân chủ, tự do của ta để tuyên truyền xuyên tạc"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_015",
+      "topicId": "bai_1",
+      "question": "Thủ đoạn “Diễn biến hoà bình”, kẻ thù triệt để lợi dụng chính sách tự do tôn giáo của Đảng ta để:",
+      "options": [
+        "Truyền bá mê tín dị đoan và tư tưởng phản động chống chủ nghĩa xã hội",
+        "Truyền đạo trái phép nhằm thực hiện âm mưu tôn giáo hoá dân tộc",
+        "Truyền bá mê tín dị đoan, tập hợp lực lượng để chống phá cách mạng",
+        "Truyền bá mê tín và tổ chức lực lượng khủng bố"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_016",
+      "topicId": "bai_1",
+      "question": "Một trong những nội dung kẻ thù lợi dụng để chống phá cách mạng Việt Nam về vấn đề dân tộc là:",
+      "options": [
+        "Lợi dụng các thành tự phát triển kinh tế của đồng bào để gây mâu thuẫn, kích động",
+        "Lợi dụng những truyền thống tốt đẹp của đồng bào dân tộc để kích động, gây chia rẽ",
+        "Lợi dụng tư tưởng đòi li khai, tự quyết dân tộc để kích động",
+        "Lợi dụng chính sách bình đẳng đoàn kết của các dân tộc để gây mâu thuẫn, kích động"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_017",
+      "topicId": "bai_1",
+      "question": "Một trong những thủ đoạn chống phá trên lĩnh vực quốc phòng, an ninh:",
+      "options": [
+        "Đòi tách quân đội, công an với các tổ chức chính trị xã hội khác",
+        "Đòi phi chính trị hóa và củng cố đối với lực lượng vũ trang nhân dân",
+        "Đòi phủ nhận vai trò lãnh đạo của Đảng trong lĩnh vực quốc phòng, an ninh",
+        "Đòi trung lập công an và tách quân đội khỏi các tổ chức chính trị xã hội khác"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_018",
+      "topicId": "bai_1",
+      "question": "Một trong những thủ đoạn chống phá trên lĩnh vực đối ngoại trong chiến lược “Diễn biến hoà bình”:",
+      "options": [
+        "Chia rẽ Việt Nam với các nước xã hội chủ nghĩa và các cường quốc trên thế giới",
+        "Chia rẽ Việt Nam với Lào, Trung Quốc và các nước xã hội chủ nghĩa",
+        "Chia rẽ Việt Nam với Campuchia, Trung Quốc và các nước tiến bộ",
+        "Chia rẽ Việt Nam với Lào, Campuchia và các nước xã hội chủ nghĩa"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_019",
+      "topicId": "bai_1",
+      "question": "Trong các thủ đoạn sau, thủ đoạn nào không phải của chiến lược diễn biến hòa bình?",
+      "options": [
+        "Xâm nhập về văn hóa",
+        "Phát động chiến tranh hạt nhân",
+        "Chống phá về chính trị tư tưởng",
+        "Vô hiệu hóa lực lượng vũ trang"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_020",
+      "topicId": "bai_1",
+      "question": "Trong quá trình bạo loạn, bọn phản động tìm mọi cách để:",
+      "options": [
+        "Mở rộng quy mô, lực lượng, kêu gọi nước ngoài can thiệp",
+        "Mở rộng phạm vi, quy mô, lực lượng, kêu gọi tài trợ của nước ngoài",
+        "Mở rộng phạm vi, quy mô, lực lượng, đập phá trụ sở, uy hiếp chính quyền địa phương",
+        "Mở rộng phạm vi, quy mô, lực lượng, đập phá trụ sở, lật đổ chính quyền địa phương"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_021",
+      "topicId": "bai_1",
+      "question": "Một trong những mục tiêu phòng chống chiến lược “Diễn biến hoà bình”:",
+      "options": [
+        "Bảo vệ vững chắc nhà nước xã hội chủ nghĩa",
+        "Giữ vững ổn định chính trị - xã hội của đất nước",
+        "Bảo vệ vững chắc độc lập, chủ quyền của quốc gia, dân tộc",
+        "Bảo vệ vững chắc toàn vẹn lãnh thổ của Tổ quốc"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_021b",
+      "topicId": "bai_1",
+      "question": "Nguyên tắc xử lí khi có bạo loạn diễn ra là:",
+      "options": [
+        "Nhanh gọn, kiên quyết, linh hoạt, đúng đối tượng, không để lan rộng, kéo dài",
+        "Nhanh chóng xử lý, kiên quyết, triệt để, mềm dẻo, không để bị động, kéo dài",
+        "Nhanh gọn, linh hoạt, khôn khéo, đúng đối tượng, không để bị động, kéo dài",
+        "Kiên quyết, triệt để, mềm dẻo, xử lý đúng đối tượng, không để lan rộng, kéo dài"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_023",
+      "topicId": "bai_1",
+      "question": "Để góp phần làm thất bại chiến lược “Diễn biến hoà bình”, bạo loạn lật đổ cần nắm vững một trong những mục tiêu?",
+      "options": [
+        "Bảo vệ hoạt động quản lý hành chính thường xuyên của các cơ quan nhà nước",
+        "Bảo vệ tính mạng và tài sản của nhân dân",
+        "Bảo vệ sự nghiệp đổi mới và lợi ích quốc gia, dân tộc",
+        "Bảo vệ an ninh văn hóa và quá trình hội nhập"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_024",
+      "topicId": "bai_1",
+      "question": "Một trong những quan điểm trong đấu tranh phòng chống chiến lược “Diễn biến hoà bình”:",
+      "options": [
+        "Là một cuộc đấu tranh dân tộc rất gay go, quyết liệt trên mọi lĩnh vực",
+        "Là một cuộc đấu tranh giai cấp gay go, quyết liệt, lâu dài và phức tạp trên mọi lĩnh vực",
+        "Là cuộc đấu tranh giai cấp; dân tộc gay go, quyết liệt, lâu dài và phức tạp trên mọi lĩnh vực",
+        "Là một cuộc đấu tranh giải quyết vấn đề ai thắng ai giữa chủ nghĩa tư bản và chủ nghĩa xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_024b",
+      "topicId": "bai_1",
+      "question": "Nhiệm vụ phòng chống chiến lược “Diễn biến hoà bình”, bạo loạn lật đổ được xác định là:",
+      "options": [
+        "Nhiệm vụ cấp bách hàng đầu và là nhiệm vụ thường xuyên, lâu dài",
+        "Nhiệm vụ chủ yếu trước mắt trong các nhiệm vụ quốc phòng, an ninh ở nước ta hiện nay",
+        "Nhiệm vụ cơ bản lâu dài trong các nhiệm vụ quốc phòng, an ninh ở nước ta hiện nay",
+        "Nhiệm vụ cơ bản, lâu dài ở nước ta hiện nay"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_026",
+      "topicId": "bai_1",
+      "question": "Nghị quyết 04 của Ban chấp hành Trung ương khóa XII chỉ ra bao nhiêu biểu hiện “tự diễn biến”, “tự chuyển hóa”?",
+      "options": [
+        "25 biểu hiện",
+        "27 biểu hiện",
+        "29 biểu hiện",
+        "30 biểu hiện"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_026b",
+      "topicId": "bai_1",
+      "question": "Phòng chống chiến lược “diễn biến hoà bình”, bạo loạn lật đổ cần phát huy sức mạnh tổng hợp của:",
+      "options": [
+        "Toàn dân dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+        "Toàn dân, toàn quân dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+        "Toàn dân, lực lượng vũ trang dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+        "Toàn dân, của cả hệ thống chính trị dưới sự lãnh đạo của Đảng Cộng sản Việt Nam"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_028",
+      "topicId": "bai_1",
+      "question": "Một trong những giải pháp phòng chống chiến lược “Diễn biến hoà bình”, bạo loạn lật đổ",
+      "options": [
+        "Nâng cao nhận thức về âm mưu phá hoại của kẻ thù",
+        "Xây dựng ý thức bảo vệ Tổ quốc cho toàn dân",
+        "Xây dựng các tổ chức chính trị vững mạnh",
+        "Xây dựng các lực lượng vũ trang đặc biệt là công an vững mạnh"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_029",
+      "topicId": "bai_1",
+      "question": "Một trong những giải pháp phòng chống chiến lược diễn biến hoà bình, bạo loạn lật đổ:",
+      "options": [
+        "Đẩy mạnh công nghiệp hoá hiện đại hoá, chống nguy cơ tụt hậu kinh tế",
+        "Xây dựng cơ sở chính trị - xã hội vững mạnh về mọi mặt",
+        "Đẩy lùi các hủ tục lạc hậu, mê tín dị đoan và các tệ nạn xã hội",
+        "Xây dựng lòng yêu nước cho tuổi trẻ nhất là học sinh, sinh viên"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_030",
+      "topicId": "bai_1",
+      "question": "Một trong những giải pháp phòng chống chiến lược “Diễn biến hòa bình”, bạo loạn lật đổ:",
+      "options": [
+        "Tăng cường quan hệ đối ngoại với các nước, các chế độ chính trị trên thế giới",
+        "Xây dựng, luyện tập các phương án, các tình huống chống “Diễn biến hòa bình”, bạo loạn lật đổ",
+        "Tăng cường quan hệ với các nước xã hội chủ nghĩa và các đảng cộng sản trên thế giới",
+        "Xây dựng lực lượng chuyên trách để phòng chống “Diễn biến hòa bình”, bạo loạn lật đổ"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_031",
+      "topicId": "bai_1",
+      "question": "Sinh viên cần làm gì để góp phần làm thất bại chiến lược \"Diễn biến hòa bình\", bạo loạn lật đổ của kẻ thù:",
+      "options": [
+        "Luôn học tập phấn đấu, nâng cao cảnh giác tự bảo vệ mình, bảo vệ nơi mình cư trú",
+        "Luôn nâng cao cảnh giác tích cực tham gia các hoạt động phong trào ở nhà trường và địa phương",
+        "Tích cực học tập, rèn luyện, nâng cao tinh thần cảnh giác cách mạng, phát hiện, đấu tranh, ngăn ngừa",
+        "Tích cực học tập, rèn luyện tham gia xây dựng thế trận quốc phòng, an ninh nhân dân trong mọi tình huống"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_032",
+      "topicId": "bai_2",
+      "question": "Xu thế lớn trong mối quan hệ giữa các dân tộc trên thế giới trong giai đoạn hiện nay:",
+      "options": [
+        "Toàn cầu hóa diễn biến phức tạp",
+        "Hòa bình hợp tác và phát triển",
+        "Xung đột dân tộc, sắc tộc, tôn giáo, chạy đua vũ trang",
+        "Độc lập,tự chủ, tự lực, tự cường, chống can thiệp"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_033",
+      "topicId": "bai_2",
+      "question": "Quan hệ dân tộc, sắc tộc hiện nay trên thế giới vẫn diễn ra phức tạp ở phạm vi:",
+      "options": [
+        "Châu Phi và châu Mỹ Latinh",
+        "Châu Á và châu Âu",
+        "Các nước xã hội chủ nghĩa",
+        "Quốc gia, khu vực và quốc tế"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_034",
+      "topicId": "bai_2",
+      "question": "Vấn đề dân tộc, sắc tộc đã gây nên những hậu quả nặng nề về lĩnh vực nào?",
+      "options": [
+        "Văn hoá, xã hội, đe doạ hoà bình thế gới",
+        "Văn hóa, quân sự, chính trị, an ninh toàn bộ khu vực và quốc tế",
+        "Kinh tế, chính trị, văn hoá, xã hội, môi trường cho các quốc gia",
+        "Kinh tế, khủng hoảng kinh tế, tài chính thế giới"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_035",
+      "topicId": "bai_2",
+      "question": "Một trong những nội dung giải quyết vấn đề dân tộc theo quan điểm của Lênin:",
+      "options": [
+        "Các dân tộc phải phân chia đẳng cấp rõ ràng",
+        "Các dân tộc hoàn toàn bình đẳng",
+        "Các dân tộc phải tự trị ly khai",
+        "Các dân tộc phải có nền văn hoá chung"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_036",
+      "topicId": "bai_2",
+      "question": "Tư tưởng Hồ Chí Minh, về nội dung giải quyết vấn đề dân tộc:",
+      "options": [
+        "Phải toàn diện, phong phú, sâu sắc, khoa học và cách mạng",
+        "Phải xây dựng quan hệ tốt đẹp giữa các dân tộc trong đại gia đình các dân tộc Việt Nam",
+        "Phải xây dựng quan hệ tốt đẹp giữa dân tộc Việt Nam với các quốc gia, dân tộc trên thế giới",
+        "Phải bình đẳng, đoàn kết, tôn trọng và giúp đỡ cùng phát triển"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_037",
+      "topicId": "bai_2",
+      "question": "Đồng bào các dân tộc Jrai, Êđê, BaNa sinh sống chủ yếu ở khu vực nào?",
+      "options": [
+        "Các tỉnh Tây Nguyên",
+        "Ở các tỉnh miền núi tiếp giáp biên giới",
+        "Các tỉnh Nam Trung Bộ",
+        "Các tỉnh miền núi phía Bắc"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_038",
+      "topicId": "bai_2",
+      "question": "Một trong những đặc trưng của các dân tộc Việt Nam là:",
+      "options": [
+        "Là lịch sử đánh giặc ngoại xâm",
+        "Có truyền thống đoàn kết, gắn bó xây dựng Quốc gia thống nhất",
+        "Đoàn kết gắn bó trong chiến tranh bảo vệ Tổ quốc xã hội chủ nghĩa",
+        "Cần cù sáng tạo trong xây dựng đất nước"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_039",
+      "topicId": "bai_2",
+      "question": "Một trong những đặc trưng của các dân tộc ở Việt Nam là:",
+      "options": [
+        "Các dân tộc thiểu số ở Việt Nam cư trú du canh, du cư",
+        "Các dân tộc thiểu số ở Việt Nam cư trú tập trung",
+        "Các dân tộc thiểu số ở Việt Nam cư trú ở rừng núi",
+        "Các dân tộc thiểu số ở Việt Nam cư trú phân tán và xen kẽ"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_040",
+      "topicId": "bai_2",
+      "question": "Một trong những đặc trưng của các dân tộc ở Việt Nam là:",
+      "options": [
+        "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển cao",
+        "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển còn hạn chế",
+        "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển không đều",
+        "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển đồng đều"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_041",
+      "topicId": "bai_2",
+      "question": "Thực hiện chính sách dân tộc của Đảng, cần chống các biểu hiện gì?",
+      "options": [
+        "Tư tưởng dân tộc lớn, Kì thị, hẹp hòi, chia rẽ dân tộc",
+        "Thiếu hiểu biết các phong tục tập quán các dân tộc Việt Nam",
+        "Lợi dụng vấn đề dân tộc đòi tự trị gây mất ổn định chính trị",
+        "Lợi dụng vấn đề dân tộc để chống phá khối đại đoàn kết dân tộc"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_042",
+      "topicId": "bai_2",
+      "question": "Tôn giáo là gì?",
+      "options": [
+        "Là một hình thức ý thức xã hội, phản ánh hiện thực khách quan, theo quan niệm ảo tưởng, mê tín",
+        "Là một hình thái ý thức xã hội, phản ánh hiện thực khách quan, theo quan niệm hoang đường",
+        "Là một hình thái phản ánh ý thức xã hội, mang tính khách quan, theo quan niệm hư ảo",
+        "Là sự phản ánh hiện thực khách quan, nhận thức theo quan điểm hoang đường, ảo tưởng"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_043",
+      "topicId": "bai_2",
+      "question": "Tôn giáo là một hình thái ý thức xã hội, phản ánh hiện thực khách quan, theo:",
+      "options": [
+        "Trào lưu của xã hội phù hợp với tư tưởng, tình cảm, niềm tin của con người",
+        "Quy luật phát triển của đời sống xã hội, được mọi người tin tưởng tham gia",
+        "Quan niệm hoang đường, ảo tưởng, phù hợp với tâm lý, hành vi của con người",
+        "Chuẩn mực đạo đức, truyền thống được con người tiếp nhận tin theo"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_044",
+      "topicId": "bai_2",
+      "question": "Trong đời sống xã hội, tôn giáo là một cộng đồng xã hội có yếu tố nào sau đây?",
+      "options": [
+        "Hệ thống tôn giáo với các hoạt động của tu sĩ",
+        "Hệ thống giáo lý; nghi lễ và tổ chức tôn giáo",
+        "Tín ngưỡng tôn giáo, các hoạt động tôn giáo trong nước",
+        "Hệ thống chính trị của tôn giáo và tín ngưỡng"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_045",
+      "topicId": "bai_2",
+      "question": "Tôn giáo có nguồn gốc từ các yếu tố:",
+      "options": [
+        "Kinh tế - xã hội, ý thức và hành vi",
+        "Chính trị xã hội, tinh thần và tâm lý",
+        "Kinh tế - xã hội, nhận thức và tâm lý",
+        "Chính trị - xã hội, kinh tế và tinh thần"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_046",
+      "topicId": "bai_2",
+      "question": "“Tình cảm, cảm xúc, tâm trạng lo âu, sợ hãi…đã dẫn con người đến sự khuất phục”. Nội dung này muốn nói đến nguồn gốc nào của tôn giáo?",
+      "options": [
+        "Nguồn gốc nhận thức của tôn giáo",
+        "Nguồn gốc kinh tế - xã hội",
+        "Nguồn gốc tâm lý của tôn giáo",
+        "Nguồn gốc văn hóa của tôn giáo"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_047",
+      "topicId": "bai_2",
+      "question": "Một trong những nguyên nhân làm cho tôn giáo tiếp tục tồn tại và phát triển là gì?",
+      "options": [
+        "Con người còn phụ thuộc vào sự phát triển của khoa học kỹ thuật",
+        "Con người vẫn chưa làm chủ hoàn toàn tự nhiên, xã hội và tư duy",
+        "Do thiên tai, song thần, động đất…, ảnh hưởng đến dời sống xã hội",
+        "Tất cả các phương án còn lại đều đúng"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_048",
+      "topicId": "bai_2",
+      "question": "Khi nào thì tôn giáo mất đi?",
+      "options": [
+        "Khi những nguồn gốc sinh ra tôn giáo mất đi",
+        "Khi con người làm chủ hoàn toàn tự nhiên, xã hội và tư duy",
+        "Khi chế độ chủ nghĩa xã hội được xây dựng thành công trên phạm vi toàn thế giới",
+        "Tôn giáo không bao giờ mất đi"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_049",
+      "topicId": "bai_2",
+      "question": "Xung đột giữa các tôn giáo thể hiện tính chất gì của tôn giáo?",
+      "options": [
+        "Tính lịch sử",
+        "Tính quần chúng",
+        "Tính chính trị",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_050",
+      "topicId": "bai_2",
+      "question": "Giải quyết vấn đề tôn giáo phải gắn với quá trình nào?",
+      "options": [
+        "Xóa bỏ xã hội cũ, tiến hành đổi mới toàn diện xã hội",
+        "Xây dựng xã hội mới, đồng thời.tiến hành đổi mới toàn diện xã hội cũ",
+        "Cải tạo xã hội cũ, xây dựng xã hội mới - xã hội xã hội chủ nghĩa",
+        "Cải tạo xã hội cũ, tiến hành đổi mới toàn diện xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_051",
+      "topicId": "bai_2",
+      "question": "Theo quan điểm của Chủ nghĩa Mác - Lênin, giải quyết vấn đề tôn giáo trong cách mạng xã hội chủ nghĩa là:",
+      "options": [
+        "Quán triệt quan điểm tôn trọng luật pháp",
+        "Quán triệt quan điểm lịch sử cụ thể",
+        "Quán triệt quan điểm tôn trọng quần chúng",
+        "Quán triệt quan điểm tôn trọng giáo lý"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_052",
+      "topicId": "bai_2",
+      "question": "Nội dung cốt lõi của công tác tôn giáo ở Việt Nam là:",
+      "options": [
+        "Vận động quần chúng sống “kính chúa yêu nước”",
+        "Vận động quần chúng sống “phúc âm trong lòng dân tộc”",
+        "Vận động quần chúng sống “tốt đời, đẹp đạo”",
+        "Vận động quần chúng sống “từ bi, bác ái”"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_053",
+      "topicId": "bai_3",
+      "question": "Môi trường là gì?",
+      "options": [
+        "Là sản phẩm của tự nhiên và những yếu tố do con người tạo ra",
+        "Là hệ thống các lĩnh vực về tự nhiên, xã hội có tác động đến con người và xã hội",
+        "Là hệ thống các yếu tố sẵn có trong tự nhiên có tác động đến con người và sinh vật và xã hội",
+        "Bao gồm các yếu tố vật chất tự nhiên và nhân tạo quan hệ mật thiết với nhau bao quanh con người"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_053b",
+      "topicId": "bai_2",
+      "question": "Để vô hiệu hoá sự lợi dụng vấn đề dân tộc, tôn giáo ở Việt Nam, giải pháp chung cơ bản nhất là:",
+      "options": [
+        "Thực hiện tốt chính sách đại đoàn kết toàn dân tộc",
+        "Thực hiện tốt chính sách phát triển kinh tế - xã hội",
+        "Thực hiện tốt chính sách xoá đói giảm nghèo",
+        "Thực hiện tốt chính sách đền ơn đáp nghĩa"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_054",
+      "topicId": "bai_3",
+      "question": "Thành phần môi trường gồm?",
+      "options": [
+        "Đất, nước, không khí",
+        "Âm thanh, ánh sáng",
+        "Sinh vật và các hình thái vật chất khác",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_055",
+      "topicId": "bai_3",
+      "question": "Một trong các nội dung của pháp luật về bảo vệ môi trường là?",
+      "options": [
+        "Phòng ngừa các hành vi tác động xấu đến môi trường sinh thái",
+        "Phòng ngừa, hạn chế các tác động xấu đến môi trường",
+        "Phòng ngừa các tác động ảnh hưởng đến môi trường sinh thái",
+        "Phòng ngừa các hành vi hủy hoại đến lĩnh vực môi trường"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_056",
+      "topicId": "bai_3",
+      "question": "Một trong các nội dung của pháp luật về bảo vệ môi trường là?",
+      "options": [
+        "Khắc phục ô nhiễm, suy thoái, cải thiện, phục hồi môi trường",
+        "Phòng ngừa các tác động ảnh hưởng đến môi trường sinh thái",
+        "Khai thác, bảo vệ sử dụng có kế hoạch môi trường tài nguyên",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_057",
+      "topicId": "bai_3",
+      "question": "Vai trò của pháp luật trong công tác bảo vệ môi trường là?",
+      "options": [
+        "Xây dựng hệ thống các quy chuẩn; tiêu chuẩn môi trường để bảo vệ môi trường",
+        "Qui định trách nhiệm của các tổ chức, cá nhân trong bảo vệ môi trường",
+        "Xây dựng hệ thống các văn bản mang tính pháp lý để bảo vệ môi trường",
+        "Xây dựng hệ thống các văn bản, qui phạm pháp luật về lĩnh vực môi trường"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_058",
+      "topicId": "bai_3",
+      "question": "Vai trò của pháp luật trong công tác bảo vệ môi trường là?",
+      "options": [
+        "Qui định trách nhiệm của các tổ chức, cá nhân trong bảo vệ môi trường",
+        "Giải quyết các tranh chấp liên quan đến bảo vệ môi trường",
+        "Phòng ngừa, hạn chế các hành vi tác động xấu đến môi trường",
+        "Khai thác, bảo vệ sử dụng có kế hoạch môi trường tài nguyên"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_059",
+      "topicId": "bai_3",
+      "question": "Một trong những quy định của pháp luật về bảo vệ môi trường là?",
+      "options": [
+        "Quy định về phòng ngừa các tác động ảnh hưởng đến môi trường sinh thái",
+        "Quy định các mức phạt cụ thể ảnh hưởng đến bảo vệ môi trường",
+        "Quy định pháp luật về tổ chức, quản lý các hoạt động bảo vệ môi trường",
+        "Quy định pháp luật về nghiêm cấm các hành vi vi phạm đến bảo vệ môi trường"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_060",
+      "topicId": "bai_3",
+      "question": "Một trong những quy định của pháp luật về bảo vệ môi trường là?",
+      "options": [
+        "Pháp luật xử lý vi phạm trong lĩnh vực bảo vệ môi trường",
+        "Pháp luật về nghiêm cấm các hành vi vi phạm đến bảo vệ môi trường",
+        "Pháp luật về giáo dục cụ thể đối với hành vi vi phạm đến bảo vệ môi trường",
+        "Pháp luật quy định các hành vi gây ô nhiểm môi trường đều phải chịu trách nhiệm hình sự"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_061",
+      "topicId": "bai_3",
+      "question": "Hình thức vi phạm pháp luật về bảo vệ môi trường là?",
+      "options": [
+        "Tội phạm về môi trường và vi phạm hành chính trong lĩnh vực bảo vệ môi trường",
+        "Chống người thi hành công vụ trong lĩnh vực bảo vệ môi trường sinh thái",
+        "Vi phạm các quy định của pháp luật gây hậu quả về bảo vệ môi trường",
+        "Những hành vi có lỗi do cá nhân, tổ chức thực hiện gây hậu quả đến môi trường"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_062",
+      "topicId": "bai_3",
+      "question": "Nguyên nhân, điều kiện của vi phạm pháp luật về môi trường là?",
+      "options": [
+        "Sự nhận thức của các cá nhân về bảo vệ môi trường còn hạn chế",
+        "Tuyên truyền của cơ quan Nhà nước về bảo vệ môi trường còn bất cập",
+        "Sự phát triển “quá nhanh” và “nóng” của kinh tế - xã hội...",
+        "Pháp luật về bảo vệ môi trường, về xử lý hành vi vi phạm chưa đủ mạnh..."
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_063",
+      "topicId": "bai_3",
+      "question": "Nguyên nhân về phía đối tượng vi phạm là?",
+      "options": [
+        "Ý thức coi thường pháp luật, không tuân thủ các quy tắc, chuẩn mực xã hội",
+        "Thiếu hiểu biết về luật pháp đối với lĩnh vực bảo vệ môi trường",
+        "Do vụ lợi của các cá nhân, tổ chức dẫn tới coi thường pháp luật",
+        "Do tác động mặt trái của kinh tế thị trường và những hiện tượng tiêu cực khác"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_064",
+      "topicId": "bai_3",
+      "question": "Phòng, chống vi phạm pháp luật về bảo vệ môi trường là hoạt động:",
+      "options": [
+        "Của các nghành, các đoàn thể và mọi công dân",
+        "Của các cơ quan Nhà nước, các tổ chức xã hội và công dân",
+        "Của các cơ quan chức năng có nhiệm vụ trong lĩnh vực bảo vệ môi trường",
+        "Của Bộ Nông nghiệp và Môi trường cùng các cơ quan chuyên trách"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_065",
+      "topicId": "bai_3",
+      "question": "Cách giải quyết khi vi phạm pháp luật về bảo vệ môi trường xảy ra?",
+      "options": [
+        "Hạn chế đến mức thấp nhất hậu quả tác hại",
+        "Chỉ xử lý khi hậu quả gây thiệt hại đến môi trường ở mức độ nghiêm trọng",
+        "Điều tra tìm hiểu nguyên nhân, điều kiện của hành vi vi phạm",
+        "Nhắc nhở người vi phạm mà không cần thực hiện các biện pháp khắc phục hậu quả"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_066",
+      "topicId": "bai_3",
+      "question": "Nội dung, biện pháp phòng, chống vi phạm pháp luật về bảo vệ môi trường:",
+      "options": [
+        "Nắm tình hình vi phạm pháp luật về bảo vệ môi trường",
+        "Xác định và làm rõ các nguyên nhân, điều kiện của vi phạm",
+        "Tổ chức lực lượng tiến hành các hoạt động khắc phục",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_067",
+      "topicId": "bai_3",
+      "question": "Các biện pháp phòng, chống vi phạm pháp luật về bảo vệ môi trường:",
+      "options": [
+        "Các biện pháp phòng, chống chung và cụ thể",
+        "Sử dụng nhiều biện pháp trong lĩnh vực bảo vệ môi trường",
+        "Tuyên truyền các qui định của Nhà nước về bảo vệ môi trường",
+        "Thành lập lực lượng chuyên trách trong lĩnh vực bảo vệ môi trường"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_068",
+      "topicId": "bai_3",
+      "question": "Chủ thể tham gia phòng, chống vi phạm pháp luật về bảo vệ môi trường:",
+      "options": [
+        "Là trách nhiệm của các cơ quan, đoàn thể",
+        "Là trách nhiệm của các Ban, Ngành được Nhà nước qui định",
+        "Là trách nhiệm của toàn xã hội",
+        "Là trách nhiệm của các tổ chức và công dân"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_069",
+      "topicId": "bai_3",
+      "question": "Trách nhiệm của nhà trường trong phòng, chống vi phạm về bảo vệ môi trường:",
+      "options": [
+        "Tổ chức các buổi tuyên truyền về bảo vệ môi trường",
+        "Tổ chức các buổi tọa đàm, trao đổi về bảo vệ môi trường",
+        "Tổ chức các cuộc thi tìm hiểu về bảo vệ môi trường",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_070",
+      "topicId": "bai_3",
+      "question": "Trách nhiệm của sinh viên trong phòng, chống vi phạm về bảo vệ môi trường:",
+      "options": [
+        "Nắm vững các quy định của pháp luật về bảo vệ môi trường",
+        "Xây dựng ý thức trách nhiệm trong các hoạt động bảo vệ môi trường",
+        "Tham ra tích cực trong các phong trào về bảo vệ môi trường",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_071",
+      "topicId": "bai_4",
+      "question": "Pháp luật về bảo đảm trật tự, an toàn giao thông là gì?",
+      "options": [
+        "Là một bộ phận của hệ thống pháp luật hành chính nhà nước",
+        "Là hệ thống pháp luật của nhà nước qui định về an toàn giao thông",
+        "Là một bộ phận của pháp luật qui định các hành vi vi phạm giao thông",
+        "Là một bộ phận của pháp luật nước Cộng Hòa Xã Hội Chủ Nghĩa Việt Nam"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_072",
+      "topicId": "bai_4",
+      "question": "Một trong những vai trò của pháp luật về bảo đảm trật tự, an toàn giao thông (TTATGT)?",
+      "options": [
+        "Là những qui định của Nhà nước về tổ chức thực hiện bảo đảm TTATGT",
+        "Là ý chí của Nhà nước để chỉ đạo và tổ chức thực hiện bảo đảm TTATGT",
+        "Là những qui định cụ thể của Nhà nước để tổ chức thực hiện TTATGT",
+        "Là một bộ phận của pháp luật qui định các hành vi vi phạm TTATGT"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_073",
+      "topicId": "bai_4",
+      "question": "Một trong những vai trò của pháp luật về bảo đảm trật tự, an toàn giao thông (TTATGT)?",
+      "options": [
+        "Là những quy định của Nhà nước về tổ chức thực hiện bảo đảm TTATGT",
+        "Là cơ sở, công cụ thực hiện chức năng quản lý nhà nước về bảo đảm TTATGT",
+        "Là cơ sở pháp lý của nhà nước để điều hành quản lý trong lĩnh vực TTATGT",
+        "Là công cụ của nhà nước trong thực hiện về bảo đảm TTATGT"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_074",
+      "topicId": "bai_4",
+      "question": "Vi phạm pháp luật về bảo đảm trật tự, an toàn giao thông có 2 dạng:",
+      "options": [
+        "Vi phạm do chủ quan và vi phạm do khách quan",
+        "Vi phạm thông thường và vi phạm nghiêm trọng",
+        "Vi phạm hành chính và vi phạm nghiêm trọng",
+        "Vi phạm hành chính và vi phạm hình sự"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_075",
+      "topicId": "bai_4",
+      "question": "Thế nào là vi phạm hành chính?",
+      "options": [
+        "Là vi phạm do vô tình, khách quan gây ra",
+        "Là hành vi có lỗi mà không phải là tội phạm",
+        "Là vi phạm không gây hậu quả nghiêm trọng",
+        "Là hành vi có lỗi nhưng do nguyên nhân khách quan"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_076",
+      "topicId": "bai_4",
+      "question": "Vi phạm hình sự về bảo đảm trật tự, an toàn giao thông là gì?",
+      "options": [
+        "Là những hành vi thực hiện cố ý vi phạm, bị xử phạt hành chính",
+        "Là những hành vi vô ý, bị xử phạt hành chính trong lĩnh vực giao thông",
+        "Là những hành vi nguy hiểm cho xã hội",
+        "Là những hành vi gây tai nạn giao thông"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_077",
+      "topicId": "bai_4",
+      "question": "Đâu không phải là chủ thể thực hiện phòng chống vi phạm pháp luật về trật tự an toàn giao thông",
+      "options": [
+        "Các cơ quan bảo vệ pháp luật",
+        "Các tổ chức xã hội",
+        "Các tổ chức quần chúng tự quản",
+        "Các tổ chức tín dụng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_078",
+      "topicId": "bai_4",
+      "question": "Giải pháp phòng chống vi phạm pháp luật về bảo đảm trật tự an toàn giao thông:",
+      "options": [
+        "Tăng cường tuyên truyền pháp luật cho lực lượng chức năng khi xảy ra tai nạn giao thông nghiêm trọng",
+        "Hạn chế kiểm tra, giám sát thường xuyên nếu người tham gia giao thông đã được phổ biến quy định pháp luật",
+        "Kiên quyết thực hiện thủ tục qua nhiều bước, hoàn thiện xây dựng quy trình phức tạp trong xử phạt vi phạm hành chính",
+        "Tăng cường tuyên truyền giáo dục nâng cao ý thức chấp hành pháp luật của người tham gia giao thông"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_079",
+      "topicId": "bai_4",
+      "question": "Dấu hiệu của vi phạm hành chính trong bảo đảm trật tự, an toàn giao thông?",
+      "options": [
+        "Hành vi đó là hành vi có lỗi do vô tình, khách quan gây ra",
+        "Hành vi đó là hành vi có lỗi nhưng do nguyên nhân khách quan",
+        "Hành vi đó là hành vi có lỗi nhưng không gây hậu quả nghiêm trọng",
+        "Hành vi đó là hành vi có lỗi được thể hiện dưới hình thức là lỗi cố ý hoặc lỗi vô ý"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_080",
+      "topicId": "bai_4",
+      "question": "Dấu hiệu của vi phạm hành chính trong bảo đảm trật tự, an toàn giao thông?",
+      "options": [
+        "Hành vi đó là hành vi không có lỗi, không bị xử lý hình sự",
+        "Hành vi đó là hành vi có lỗi, gây hậu quả nghiêm trọng, bị xử lý hình sự",
+        "Hành vi đó theo quy định của pháp luật phải bị xử phạt vi phạm hành chính",
+        "Hành vi đó là hành vi có lỗi nhưng chưa đến mức phải bị xử phạt"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_081",
+      "topicId": "bai_4",
+      "question": "Nguyên nhân, điều kiện của vi phạm pháp luật về trật tự, an toàn giao thông?",
+      "options": [
+        "Cơ sở hạ tầng giao thông còn nhiều hạn chế, bất cập",
+        "Quản lý của các cơ quan chức năng còn nhiều hạn chế, yếu kém",
+        "Nhận thức về pháp luật của người tham gia giao thông còn hạn chế",
+        "Quản lý nhà nước về hoạt động giao thông còn nhiều yếu kém, hạn chế"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_082",
+      "topicId": "bai_4",
+      "question": "Nguyên nhân, điều kiện của vi phạm pháp luật về trật tự, an toàn giao thông?",
+      "options": [
+        "Cơ sở hạ tầng giao thông ngày càng hoàn thiện",
+        "Tác động tiêu cực của các yếu tố thiên nhiên, môi trường",
+        "Quản lý của các cơ quan chức năng đồng bộ, chặt chẽ",
+        "Nhận thức về pháp luật của người tham gia giao thông ngày càng tiến bộ"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_083",
+      "topicId": "bai_4",
+      "question": "Phòng ngừa vi phạm pháp luật về bảo đảm trật tự, an toàn giao thông là:",
+      "options": [
+        "Hoạt động của lực lượng cảnh sát giao thông",
+        "Hoạt động của các lực lượng đảm bảo an toàn giao thông",
+        "Hoạt động của cơ quan có thẩm quyền đảm bảo an toàn giao thông",
+        "Hoạt động của các cơ quan Nhà nước, các tổ chức xã hội và công dân"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_084",
+      "topicId": "bai_4",
+      "question": "Đấu tranh chống vi phạm pháp luật về bảo đảm trật tự, an toàn giao thông là:",
+      "options": [
+        "Hoạt động của các cơ quan quản lý nhà nước có thẩm quyền",
+        "Hoạt động của lực lượng quản lý trong quân đội",
+        "Hoạt động của tổ chức thanh niên, cựu chiến binh",
+        "Hoạt động của các doanh nghiệp xây dựng hạ tầng giao thông"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_085",
+      "topicId": "bai_4",
+      "question": "Trách nhiệm của sinh viên trong phòng, chống vi phạm pháp luật về bảo đảm trật tự, an toàn giao thông:",
+      "options": [
+        "Nêu cao ý thức chấp hành luật giao thông",
+        "Tích cực tham gia xây dựng văn hóa giao thông",
+        "Có trách nhiệm trong việc đảm bảo an toàn giao thông",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_086",
+      "topicId": "bai_4",
+      "question": "Theo điều 260 phạt tù từ 03 năm đến 10 năm, đối với các trường hợp:",
+      "options": [
+        "Không có giấy phép lái xe theo quy định",
+        "Có sử dụng rượu, bia nồng độ cồn vượt quá qui định",
+        "Bỏ chạy để trốn tránh trách nhiệm...",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_087",
+      "topicId": "bai_4",
+      "question": "Theo điều 260 phạt tù từ 07 năm đến 15 năm, đối với các trường hợp:",
+      "options": [
+        "Làm chết 03 người trở lên;",
+        "Gây thương tích hoặc gây tổn hại cho sức khỏe của 03 người trở lên...",
+        "Gây thiệt hại về tài sản 1.500.000.000 đồng trở lên.",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_088",
+      "topicId": "bai_5",
+      "question": "Một trong những công cụ quan trọng bảo vệ quyền con người là?",
+      "options": [
+        "Thực hiện biện pháp hành chính",
+        "Thực hiện chuẩn mực xã hội theo quan điểm đạo đức",
+        "Cụ thể hóa các chế định bảo vệ quyền con người",
+        "Theo phong tục, thói quen để bảo vệ con người"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_090",
+      "topicId": "bai_5",
+      "question": "Danh dự của con người được hình thành như thế nào?",
+      "options": [
+        "Hình thành trong quá trình hoạt động thực tiễn xã hội của con người",
+        "Hình thành khi con người mới sinh ra",
+        "Hình thành qua quá trình học tập",
+        "Hình thành khi con người kết hôn"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_090b",
+      "topicId": "bai_5",
+      "question": "Bảo vệ con người là:",
+      "options": [
+        "Bảo vệ tính mạng của con người",
+        "Bảo vệ sức khỏe của con người",
+        "Bảo vệ danh dự nhân phẩm của con người",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_091",
+      "topicId": "bai_5",
+      "question": "Theo luật Hình sự Việt Nam hiện hành các tội xâm phạm danh dự nhân phẩm của con người gồm:",
+      "options": [
+        "Các tội mua bán người",
+        "Các tội làm nhục người khác",
+        "Các tội xâm phạm tình dục",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_092",
+      "topicId": "bai_5",
+      "question": "Có mấy nguyên nhân, điều kiện của tình trạng phạm DDNP?",
+      "options": [
+        "Có 6 nguyên nhân, điều kiện",
+        "Có 7 nguyên nhân, điều kiện",
+        "Có 8 nguyên nhân, điều kiện",
+        "Có 9 nguyên nhân, điều kiện"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_093",
+      "topicId": "bai_5",
+      "question": "Đâu là nguyên nhân, điều kiện của tình trạng phạm tội danh dự nhân phẩm?",
+      "options": [
+        "Những hạn chế trong giáo dục quần chúng nhân dân và sự xuống cấp về văn hóa, đạo đức, lối sống của cán bộ",
+        "Lối sống xa hoa, hưởng thụ của giới trẻ hiện nay và tác động tiêu cực của nền kinh tế thị trường tư bản",
+        "Ảnh hưởng của tội phạm xuyên quốc gia và mặt trái của nền kinh tế",
+        "Tác động trực tiếp, toàn diện của những hiện tượng xã hội tiêu cực do chế độ cũ để lại"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_094",
+      "topicId": "bai_5",
+      "question": "Trong phòng chống tội phạm thì:",
+      "options": [
+        "Phòng ngừa mang ý nghĩa chính trị - xã hội, giữ vững an ninh chính trị, trật tự xã hội",
+        "Phòng ngừa mang ý nghĩa kinh tế sâu sắc, tiết kiệm tiền của của Nhà nước và của nhân dân",
+        "Phòng ngừa mang tính đồng bộ, hệ thống kết hợp giữa nhà nước với tổ chức xã hội và công dân",
+        "Phòng ngừa là phương hướng chính, là tư tưởng chỉ đạo, phòng ngừa không để tội phạm xảy ra"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_095",
+      "topicId": "bai_5",
+      "question": "Ý nghĩa chính trị, xã hội của công tác phòng chống tội phạm?",
+      "options": [
+        "Giúp giữ vững an ninh quốc gia, giữ gìn trật tự an toàn xã hội",
+        "Trấn áp tội phạm, xây dựng địa phương trong sạch, lành mạnh",
+        "Khắc phục, thủ tiêu những nguyên nhân của tình trạng phạm tội",
+        "Hạn chế đến mức thấp nhất hậu quả, tác hại khi tội phạm xảy ra"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_096",
+      "topicId": "bai_5",
+      "question": "Làm tốt công tác phòng ngừa tội phạm có ý nghĩa kinh tế gì?",
+      "options": [
+        "Tiết kiệm ngân sách, sức lao động của nhân viên Nhà nước, của công dân",
+        "Bảo đảm cho nhân dân được an tâm tham gian lao động sản xuất",
+        "Không cần phải tổ chức lực lượng phòng chống tội phạm tốn kém",
+        "Không cần giải quyết các vấn đề liên quan đến phòng chống tội phạm"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_097",
+      "topicId": "bai_5",
+      "question": "Công tác phòng chống tội phạm cần tiến hành theo hướng nào?",
+      "options": [
+        "Phát hiện, khắc phục, hạn chế và đi đến thủ tiêu các hiện tượng xã hội tiêu cực",
+        "Xác định đúng nguyên nhân, điều kiện của tình trạng tội phạm",
+        "Xác định đúng nghuyên nhân điều kiện cấu thành tội phạm",
+        "Xác định đúng chủ trương, từng bước xoá bỏ nguyên nhân, điều kiện của tội phạm"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_098",
+      "topicId": "bai_5",
+      "question": "Mục đích của công tác phòng ngừa tội phạm?",
+      "options": [
+        "Là tìm ra các nguyên nhân, điều kiện của tình trạng phạm tội",
+        "Là ngăn chặn, hạn chế, làm giảm từng bước tiến tới loại trừ tội phạm",
+        "Là khắc phục, thủ tiêu các nguyên nhân, điều kiện của tình trạng phạm tội",
+        "Là kiên quyết triệt để thủ tiêu tội phạm"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_099",
+      "topicId": "bai_5",
+      "question": "Phòng chống tệ nạn XH là trách nhiệm của chủ thể nào?",
+      "options": [
+        "Cơ quan công an, an ninh nhân dân",
+        "Quốc hội, hội đồng nhân dân các cấp",
+        "Công an, cảnh sát, Gia đình, nhà trường",
+        "Công an, cảnh sát, toà án, viện kiểm sát"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_100",
+      "topicId": "bai_5",
+      "question": "Chức năng của Chính phủ và Uỷ ban nhân dân trong phòng chống tội phạm là?",
+      "options": [
+        "Tổ chức Nhà nước về điều hành công tác phòng chống tội phạm",
+        "Quản lí, điều hành, phối hợp, đảm bảo các điều kiện cần thiết",
+        "Có chức năng quản lí Nhà nước trong công tác phòng chống tội phạm",
+        "Phối hợp với các tổ chức trong công tác phòng chống tội phạm"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_101",
+      "topicId": "bai_5",
+      "question": "Công dân với tư cách là chủ thể trong phòng chống tội phạm phải?",
+      "options": [
+        "Thực hiện tốt các quyền, nghĩa vụ của công dân đã được quy định trong Hiến pháp",
+        "Tích cực, chủ động, đấu tranh với các loại tội phạm",
+        "Tham gia nhiệt tình có hiệu quả vào các hoạt động phòng ngừa, ngăn chặn tội phạm",
+        "Trực tiếp làm tốt công tác phòng ngừa tội phạm ở địa phương"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_102",
+      "topicId": "bai_5",
+      "question": "Nguyên tắc tổ chức hoạt động phòng chống tội phạm là?",
+      "options": [
+        "Nguyên tắc pháp chế; dân chủ xã hội chủ nghĩa",
+        "Nhân đạo trong phòng ngừa, phối hợp chặt chẽ giữa các chủ thể",
+        "Khoa học và tiến bộ; cụ thể hóa trong phòng ngừa tội phạm",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_103",
+      "topicId": "bai_5",
+      "question": "Tổ chức tiến hành các hoạt động phòng ngừa tội phạm?",
+      "options": [
+        "Tích cực, chủ động trong các hoạt động phòng ngừa tội phạm",
+        "Tăng cường hiệu lực công tác quản lý nhà nước về trật tự xã hội",
+        "Đổi mới các hoạt động, nâng cao hiệu quả phòng, chống tội phạm",
+        "Thường xuyên phát động phong trào phòng chống tội phạm"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_104",
+      "topicId": "bai_5",
+      "question": "Trong phòng chống tội phạm thì phòng ngừa chung là?",
+      "options": [
+        "Tổng hợp tất cả các biện pháp về chính trị, kinh tế, văn hoá, pháp luật, giáo dục",
+        "Tổng hợp tất cả các biện pháp về chính trị tư tưởng, kinh tế xã hội và xây dựng nếp sống văn hoá",
+        "Tổng hợp tất cả các biện pháp về xây dựng đạo đức, lối sống kết hợp với phát triển kinh tế xã hội",
+        "Tổng hợp tất cả các biện pháp kết hợp giữa hành chính và cưỡng bức phạt tù theo luật định"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_105",
+      "topicId": "bai_5",
+      "question": "Vai trò, trách nhiệm chính của nhà trường trong đấu tranh phòng chống tội phạm?",
+      "options": [
+        "Kết hợp với các tổ chức, đoàn thể quần chúng phát hiện phòng chống tội phạm",
+        "Tuyên truyền giáo dục các chương trình quốc gia phòng chống tội phạm",
+        "Kết hợp với lực lượng công an địa phương  phát hiện, đấu tranh xử lí tội phạm",
+        "Chủ động nghiên cứu các chủ trương biện pháp để phòng chống tội phạm"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_106",
+      "topicId": "bai_5",
+      "question": "Vai trò, trách nhiệm chính của nhà trường trong đấu tranh phòng chống tội phạm?",
+      "options": [
+        "Phối hợp với các lực lượng, đoàn thể quần chúng đảm an ninh trật tự",
+        "Tổ chức cho sinh viên tham gia kí kết không tham gia tệ nạn xã hội",
+        "Kết hợp với lực lượng công an địa phương đảm bảo an ninh trật tự",
+        "Thường xuyên tổ chức sơ, tổng kết rút kinh nghiệm trong đảm bảo an ninh trật tự"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_107",
+      "topicId": "bai_5",
+      "question": "Trách nhiệm của sinh viên trong đấu tranh phòng chống tội phạm?",
+      "options": [
+        "Tích cực học tập năng cao nhận thức về công tác an ninh trật tự",
+        "Tích cực tham gia các tổ chức an ninh trật tự tại trường",
+        "Tuyên truyền phổ biến pháp luật cho mọi người",
+        "Chấp hành nghiêm các quy chế do nhà trường đề ra"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_108",
+      "topicId": "bai_5",
+      "question": "Để phòng ngừa hậu quả của tội phạm ở trường lớp, trách nhiệm của sinh viên là?",
+      "options": [
+        "Không tham gia vào các tệ nạn xã hội và hoạt động của nhà trường dưới bất cứ hình thức nào",
+        "Phối hợp với Công an và địa phương rà soát, cung cấp số sinh viên nghi vấn vi phạm",
+        "Không ngừng học tập, nâng cao kiến thức, ý thức pháp luật và nội dung cơ bản nhất về phòng ngừ tội phạm",
+        "Xây dụng môi trường học tập trong sạch, quản lý sinh viên chặt chẽ, ký kết không tham gia các tệ nạn xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_110",
+      "topicId": "bai_6",
+      "question": "Thông tin mạng là gì?",
+      "options": [
+        "Là các nội dung được đăng tải trên các nền tảng mạng xã hội",
+        "Là sự phản ánh của xã hội trên không gian mạng",
+        "Là những thông tin được lưu trữ, truyền đưa, thu thập và xử lý thông qua mạng",
+        "Là các dữ liệu được lưu trữ trong bộ nhớ của hệ thống máy tính và trên mạng xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_111",
+      "topicId": "bai_6",
+      "question": "Thông tin có vai trò gì?",
+      "options": [
+        "Là một loại nguồn lực đặc biệt quan trọng",
+        "Giúp con người nhận biết các sự vật, hiện tượng",
+        "Giúp con người trong giao tiếp và hoạt động xã hội",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_112",
+      "topicId": "bai_6",
+      "question": "An toàn thông tin là sự bảo vệ thông tin và các hệ thống thông tin tránh bị truy nhập, sử dụng, tiết lộ, gián đoạn, sửa đổi hoặc phá hoại trái phép nhằm bảo đảm...?",
+      "options": [
+        "Tính nguyên vẹn",
+        "Tính bảo mật",
+        "Tính khả dụng",
+        "Cả ba phương án đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_113",
+      "topicId": "bai_6",
+      "question": "An toàn thông tin là gì?",
+      "options": [
+        "An toàn tuyệt đối bí mật các thông tin về an ninh quốc gia",
+        "An toàn kỹ thuật cho các hoạt động của các cơ sở hạ tầng thông tin",
+        "An toàn của các dữ liệu trong quá trình truyền tải qua các phương tiện",
+        "An toàn trong thực hiện đường lối chủ trương chính sách của Đảng, Nhà nước"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_114",
+      "topicId": "bai_6",
+      "question": "Thực trạng thông tin ở Việt Nam?",
+      "options": [
+        "Phá hoại hạ tầng mạng thông tin, ảnh hưởng tới an ninh quốc gia",
+        "An toàn an ninh mạng tiếp tục diễn biến phức tạp",
+        "Tồn tại nhiều cơ sở gây nguy cơ bị tấn công",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_115",
+      "topicId": "bai_6",
+      "question": "Yếu tố khách quan nào sau đây tác động đến an toàn thông tin mạng:",
+      "options": [
+        "Ý đồ, chính sách, chiến lược của các nước đối với Việt Nam",
+        "Tổ chức, phối hợp với lực lượng an toàn thông tin mạng",
+        "Xây dựng đường lối, chính sách pháp luật về bảo đảm an ninh thông tin",
+        "Xây dựng nguồn nhân lực đảm bảo an ninh thông tin"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_116",
+      "topicId": "bai_6",
+      "question": "Yếu tố chủ quan nào sau đây tác động đến an toàn thông tin mạng:",
+      "options": [
+        "Hoạt động của tội phạm, hacker và nhóm tin tặc nước ngoài",
+        "Y đồ, chính sách, chiến lược của các nước đối với Việt Nam",
+        "Xu thế hội nhập quốc tế trong đảm bảo an ninh mạng quốc gia",
+        "Xây dựng đường lối, chính sách pháp luật về bảo đảm an ninh thông tin của Đảng, Nhà nước"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_117",
+      "topicId": "bai_6",
+      "question": "Điều 101 Nghị định 15 qui định mức xử phạt hành vi lợi dụng mạng xã hội để cung cấp, chia sẻ thông tin giả mạo...",
+      "options": [
+        "Phạt tiền từ 5 đến 10 triệu đồng",
+        "Phạt tiền từ 10 đến 20 triệu đồng",
+        "Phạt tiền từ 20 đến 25 triệu đồng",
+        "Phạt tiền từ 20 đến 30 triệu đồng"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_118",
+      "topicId": "bai_6",
+      "question": "Đặc điểm vi phạm pháp luật trên không gian mạng",
+      "options": [
+        "Mang tính xuyên quốc gia",
+        "Mang tính phi chính phủ",
+        "Mang tính toàn cầu",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_119",
+      "topicId": "bai_6",
+      "question": "Mức phạt đối với hành vi gửi hoặc phát tán thư điện tử rác, tin nhắn rác, phần mềm độc hại:",
+      "options": [
+        "Phạt tiền 60 triệu đồng",
+        "Phạt tiền 70 triệu đồng",
+        "Phạt tiền 80 triệu đồng",
+        "Phạt tiền 90 triệu đồng"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_120",
+      "topicId": "bai_6",
+      "question": "Tình hình an ninh chính trị, trật tự an toàn xã hội liên quan đến phòng chống vi phạm pháp luật trên không gian mạng:",
+      "options": [
+        "Các loại gián điệp mạng hạn chế số vụ vi phạm nhưng thủ đoạn tinh vi, gây diễn biến phức tạp",
+        "Không còn lộ lọt bí mật nhà nước và các lỗ hổng bảo mật trong hệ thống thông tin về an ninh quốc gia",
+        "Các thế lực thù địch, phản động tăng cường hoạt động gián điệp mạng, khủng bố mạng",
+        "Sự bùng nổ của trí tuệ nhân tạo và thông tin chính xác được phổ biến trên mạng xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_121",
+      "topicId": "bai_6",
+      "question": "Theo Luật An ninh mạng 2025, tội phạm mạng là gì?",
+      "options": [
+        "Là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật hình sự",
+        "Do cá nhân hoặc tổ chức thực hiện trên không gian mạng",
+        "Sử dụng công nghệ thông tin hoặc phương tiện điện tử",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_122",
+      "topicId": "bai_6",
+      "question": "Một trong những thủ đoạn tội phạm sử dụng không gian mạng lừa đảo chiếm đoạt tài sản:",
+      "options": [
+        "Công khai thông tin cá nhân, mật khẩu, mã OTP lên mạng xã hội để tăng tính minh bạch",
+        "Giả danh công an, viện kiểm soát, tòa án, để hù dọa, thông báo phạt nguội, nâng cấp tài khoản",
+        "Tự ý tải và cài đặt các phần mềm lạ, ứng dụng không rõ nguồn gốc",
+        "Tự ý cấp quyền truy cập thiết bị cho người lạ trên mạng xã hội"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_123",
+      "topicId": "bai_6",
+      "question": "Bảo vệ không gian mạng của quốc gia là:",
+      "options": [
+        "Quản lý việc sử dụng mạng xã hội của mọi công dân",
+        "Xây dựng và phát triển hạ tầng viễn thông trên toàn quốc",
+        "Bảo vệ các hệ thống thông tin",
+        "Cung cấp dịch vụ truy cập Internet tốc độ cao cho người dân"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_124",
+      "topicId": "bai_6",
+      "question": "Một trong những thủ đoạn tội phạm sử dụng không gian mạng lừa đảo chiếm đoạt tài sản:",
+      "options": [
+        "Công khai thông tin cá nhân, mật khẩu tài khoản cho người yêu trên mạng để nhận quà",
+        "Tự ý tải và cài đặt các phần mềm lạ, ứng dụng hẹn hò không rõ nguồn gốc",
+        "Bẫy tình yêu đương qua mạng, gửi gói quà, yêu cầu đóng phí",
+        "Tự ý cấp quyền truy cập thiết bị cho người lạ trên mạng xã hội"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_125",
+      "topicId": "bai_6",
+      "question": "Một trong những thủ đoạn tội phạm sử dụng không gian mạng lừa đảo chiếm đoạt tài sản:",
+      "options": [
+        "Tự ý tải và cài đặt các phần mềm lạ, ứng dụng tài chính không rõ nguồn gốc",
+        "Lập sàn giao dịch tiền ảo, ngoại hối, chứng khoán để lừa đảo",
+        "Tự ý cấp quyền truy cập thiết bị cho người lạ trên mạng xã hội để giao dịch chứng khoán.",
+        "Công khai thông tin cá nhân, mật khẩu, mã OTP lên sàn giao dịch để tăng tính minh bạch.."
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_126",
+      "topicId": "bai_6",
+      "question": "Quy tắc ứng xử cho cá nhân trên mạng xã hội:",
+      "options": [
+        "Chia sẽ mọi phát ngôn của người nổi tiếng trên không gian mạng",
+        "Chia sẽ những thông tin chưa xác thực trên các diễn đàn",
+        "Chia sẽ mọi thông tin trên mạng xã hội",
+        "Chia sẽ thông tin có nguồn gốc chính thống, đáng tin cậy"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_127",
+      "topicId": "bai_7",
+      "question": "Đặc điểm của an ninh phi truyền thống là:",
+      "options": [
+        "Ảnh hưởng và hủy hoại an ninh quốc gia nhanh hơn so với các vấn đề an ninh truyền thống",
+        "Ảnh hưởng và hủy hoại an ninh quốc gia dần dần và lâu dài hơn so với các vấn đề an ninh truyền thống",
+        "Ảnh hưởng và hủy hoại an ninh quốc gia giống như an ninh truyền thống",
+        "Ảnh hưởng đến an ninh quốc gia trong một thời gian nhất định so với an ninh truyền thống"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_127b",
+      "topicId": "bai_6",
+      "question": "Các cơ quan chuyên trách an ninh mạng",
+      "options": [
+        "Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Bộ Công an",
+        "Lực lượng bảo vệ an ninh mạng tại bộ, ngành, ủy ban nhân dân tỉnh...",
+        "Bộ Tư lệnh 86 - Bộ Quốc phòng",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_128",
+      "topicId": "bai_7",
+      "question": "Đặc điểm An ninh phi truyền thống:",
+      "options": [
+        "Mang lợi ích quốc gia dân tộc",
+        "Mang tính quần chúng nhân dân",
+        "Mang tính xuyên quốc gia",
+        "Mang tính nội bộ"
+      ],
+      "answerIndex": 2,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_130",
+      "topicId": "bai_7",
+      "question": "Trọng tâm bảo đảm an ninh quốc gia là gì?",
+      "options": [
+        "Bảo vệ lợi ích và chủ quyền quốc gia",
+        "Bảo vệ lãnh thổ quốc gia",
+        "Phòng ngừa sự chống phá từ bên trong",
+        "Phòng ngừa sự chống phá từ bên ngoài"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_130b",
+      "topicId": "bai_7",
+      "question": "Một trong những nội dung của an ninh phi truyền thống là gì?",
+      "options": [
+        "An ninh quân sự, an ninh xã hội",
+        "An ninh năng lượng, an ninh mạng",
+        "An ninh quân sự, an ninh kinh tế",
+        "An ninh môi trường, an ninh quân sự"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_131",
+      "topicId": "bai_7",
+      "question": "Một trong những thách thức an ninh phi truyền thống là:",
+      "options": [
+        "Vấn đề môi trường, cạn kiệt tài nguyên, nguồn nước sạch",
+        "Nguy cơ đến lợi ích quốc gia, dân tộc và chủ quyền biển, đảo",
+        "Vấn đề quyền lợi của quần chúng nhân dân lao động",
+        "Vấn đề về bảo vệ trật tự, an toàn xã hội"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_132",
+      "topicId": "bai_7",
+      "question": "Một trong những thách thức an ninh phi truyền thống là:",
+      "options": [
+        "Các hoạt động tội phạm, khủng bố quốc tế",
+        "Các hoạt dộng đe dọa đến lợi ích quốc gia, dân tộc và chủ quyền",
+        "Các hoạt động quân sự của các cường quốc",
+        "Các hoạt động về bảo vệ trật tự, an toàn xã hội"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_134",
+      "topicId": "bai_7",
+      "question": "Thế nào là an ninh phi truyền thống?",
+      "options": [
+        "Là an ninh có ảnh hưởng đến mọi mặt của một quốc gia dân tộc",
+        "Là an ninh gây nên sự khủng hoảng toàn diện của đời sống xã hội",
+        "Là an ninh do các thế lực thù địch trong và ngoài nước tạo ra",
+        "Là an ninh do những yếu tố phi chính trị, phi quân sự gây ra"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_134b",
+      "topicId": "bai_7",
+      "question": "An ninh phi truyền thống xuất hiện vào thời kỳ nào?",
+      "options": [
+        "Xuất hiện cùng với chiến lược diễn biến hòa bình",
+        "Xuất hiện sau chiến tranh thế giới thứ hai",
+        "Xuất hiện sau chiến tranh giải phóng ở Việt Nam 1975",
+        "Xuất hiện trong vài thập niên gần đây, từ sau chiến tranh lạnh"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_136",
+      "topicId": "bai_7",
+      "question": "Quá trình toàn cầu hóa tác động đến an ninh phi truyền thống như thế nào?",
+      "options": [
+        "Làm cho các thách thức an ninh phi truyền thống ngày càng thu hẹp hơn",
+        "Làm cho các thách thức an ninh phi truyền thống được kiểm soát tốt hơn",
+        "Làm cho các thách thức an ninh phi truyền thống không ảnh hưởng đến mỗi quốc gia",
+        "Làm cho các thách thức an ninh phi truyền thống ngày càng đậm nét, phức tạp hơn"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_136b",
+      "topicId": "bai_7",
+      "question": "Một trong những nội dung của an ninh phi truyền thống là:",
+      "options": [
+        "Phân hóa giàu nghèo ngày càng ra tăng",
+        "Cạn kiệt tài nguyên, ô nhiễm môi trường",
+        "Xuất hiện các loại tệ nạn, mê tín trong xã hội",
+        "Gây ra những xung đột vũ trang quân sự"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_137",
+      "topicId": "bai_7",
+      "question": "Giải quyết các nội dung của an ninh phi truyền thống là nhiệm vụ của:",
+      "options": [
+        "Các nước công nghiệp phát triển",
+        "Là nhiệm vụ mang tính toàn cầu",
+        "Của lực lượng gìn giữ hòa bình thế giới",
+        "Các nước lạc hậu kinh tế kém phát triển"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_139",
+      "topicId": "bai_7",
+      "question": "Các mối đe dọa An ninh phi truyền thống là:",
+      "options": [
+        "An ninh năng lượng, an ninh thông tin, biến đổi khí hậu",
+        "An ninh dân tộc, an ninh năng lượng, xung đột biên giới",
+        "An ninh tôn giáo, an ninh nguồn nước, tranh chấp lãnh hải",
+        "An ninh kinh tế, chủ nghĩa khủng bố, chiến tranh vũ trang"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_140",
+      "topicId": "bai_7",
+      "question": "Một trong những thách thức của an ninh phi truyền thống đối với nước ta là:",
+      "options": [
+        "Làm cho tội phạm kinh tế - xã hội gia tăng",
+        "Làm suy giảm đến sự phát triển kinh tế - xã hội",
+        "Là nguyên nhân dẫn đến mất trật tự an toàn xã hội",
+        "Làm mất lòng tin của nhân dân đối với Đảng, Nhà nước"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_140b",
+      "topicId": "bai_7",
+      "question": "Trong đặc điểm, có thể phân chia các vấn đề An ninh phi truyền thống thành hai nhóm:",
+      "options": [
+        "Nhóm bạo lực phi quân sự và phi bạo lực",
+        "Nhóm bạo lực quân sự và phi quân sự",
+        "Nhóm bạo lực quân sự và phi chính trị",
+        "Nhóm bạo phi chính trị và bạo lực vũ trang"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_141",
+      "topicId": "bai_7",
+      "question": "Thách thức của an ninh phi truyền thống đối với lĩnh vực quốc phòng an ninh là:",
+      "options": [
+        "Đe dọa đến an ninh chính trị đất nước",
+        "Đe dọa trực tiếp đến quốc phòng an ninh",
+        "Cản trở đến xây dựng nền quốc phòng toàn dân",
+        "Cản trở đến quá trình xây dựng Quân đội trong tình hình mới"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_143",
+      "topicId": "bai_7",
+      "question": "Một trong các giải pháp với các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Nâng cao cảnh giác giữ vững chủ quyền an ninh quốc gia",
+        "Nâng cao nhận thức về các mối đe dọa an ninh phi truyền thống",
+        "Nâng cao cảnh giác tích cực tham gia các hoạt động phòng chống",
+        "Nâng cao tinh thần cảnh giác cách mạng, phát hiện, đấu tranh, ngăn ngừa"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_144",
+      "topicId": "bai_7",
+      "question": "Một trong các giải pháp với các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Tăng cường tiềm lực quốc gia, xây dựng nền tảng kinh tế - xã hội vững chắc",
+        "Chủ động trong xây dựng kế hoạch phòng chống chiến tranh phá hoại",
+        "Chủ động ứng phó có hiệu quả với các mối đe dọa an ninh quốc gia",
+        "Chủ động và tích cực đầu tư cho công tác phòng chống hậu quả chiến tranh trong tương lai"
+      ],
+      "answerIndex": 0,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_145",
+      "topicId": "bai_7",
+      "question": "Một trong các giải pháp cơ bản phòng ngừa, ứng phó với các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Tăng cường đầu tư cho công tác phòng, chống hậu quả chiến tranh",
+        "Chủ động trong xây dựng kế hoạch phòng chống chiến tranh phá hoại",
+        "Chủ động ứng phó có hiệu quả với các mối đe dọa an ninh quốc gia",
+        "Tăng cường công tác nghiên cứu, đánh giá tình hình, dự báo kịp thời"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_146",
+      "topicId": "bai_7",
+      "question": "Các giải pháp cơ bản phòng ngừa, ứng phó với các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Nâng cao hiệu lực, hiệu quả công tác quản lý nhà nước",
+        "Tăng cường tiềm lực quốc gia, xây dựng nền tảng kinh tế - xã hội vững chắc",
+        "Tăng cường công tác nghiên cứu, đánh giá tình hình, dự báo kịp thời",
+        "Tất cả đều đúng"
+      ],
+      "answerIndex": 3,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_146b",
+      "topicId": "bai_7",
+      "question": "Một trong các giải pháp với các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Chủ động trong xây dựng kế hoạch phòng chống chiến tranh phá hoại",
+        "Nâng cao hiệu lực, hiệu quả công tác quản lý nhà nước",
+        "Chủ động trong xây dựng kế hoạch huấn luyện lực lượng dự bị động viên",
+        "Phát huy vai trò của các tổ chức tự quản trong phòng ngừa tai nạn"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    },
+    {
+      "id": "qp2_148",
+      "topicId": "bai_7",
+      "question": "Một trong các giải pháp cơ bản phòng chống các mối đe dọa an ninh phi truyền thống là:",
+      "options": [
+        "Chủ động trong xây dựng kế hoạch phòng chống chiến tranh phá hoại",
+        "Phát huy các nguồn lực xã hội, tăng cường hợp tác quốc tế",
+        "Chủ động trong xây dựng kế hoạch huấn luyện lực lượng dự bị động viên",
+        "Phát huy vai trò của các tổ chức tự quản trong phòng ngừa tai nạn"
+      ],
+      "answerIndex": 1,
+      "isOriginal": true,
+      "origin": "teacher_original",
+      "sourceRefs": [
+        {
+          "title": "NDF109. ĐC ÔN TẬP QP2, đáp án gạch dưới"
+        }
+      ]
+    }
+  ],
+  "bankNote": "Đáp án theo phần gạch dưới trong đề cương giảng viên."
+}
