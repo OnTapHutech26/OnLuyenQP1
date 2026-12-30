@@ -51,7 +51,7 @@
       const config=typeof entry==='string'?{code:entry}:entry;if(!config||!own(registry,config.code)||seenCodes.has(config.code))throw Error('Mã dạng ôn chưa có hoặc bị lặp: '+config?.code);
       seenCodes.add(config.code);const base=registry[config.code];
       // Files contain settings, never executable handlers. Only registry chooses engine.
-      const mode={...base};for(const key of ['title','description','icon','questionCount','durationMinutes','balance','repeatWrongLimit','repeatCorrectLimit','topicIds','originalRatio'])if(config[key]!==undefined)mode[key]=config[key];
+      const mode={...base};for(const key of ['title','description','icon','questionCount','durationMinutes','balance','repeatWrongLimit','repeatCorrectLimit','topicIds','originalRatio','freshRandom'])if(config[key]!==undefined)mode[key]=config[key];
       checkMode(mode);if(mode.topicIds&&(!Array.isArray(mode.topicIds)||mode.topicIds.some(t=>!topicMap.has(t))))throw Error('Dạng ôn trỏ tới nhánh không tồn tại.');
       if(mode.originalRatio!==undefined&&!finite(mode.originalRatio,0,1))throw Error('Tỉ lệ nguồn phải nằm từ 0 đến 1.');
       return mode;
@@ -94,6 +94,11 @@
     if(mode.engine==='all'||mode.engine==='mistakes')return shuffle(pool,rng);
     const n=mode.engine==='exam'?mode.questionCount:Math.min(mode.questionCount,pool.length);
     if(n>pool.length)throw Error(`Phần này có ${pool.length} câu; chưa đủ ${n} câu để thi thử. Hãy chọn phạm vi rộng hơn.`);
+    if(mode.freshRandom===true){
+      const {groups,quota}=quotas(pool,n,mode.balance||'equal',rng);
+      const selected=quota?[...groups].flatMap(([k,items])=>shuffle(items,rng).slice(0,quota.get(k))):shuffle(pool,rng).slice(0,n);
+      return shuffle(selected,rng);
+    }
     const {quota}=quotas(pool,n,mode.balance||'equal',rng),counts=new Map(),used=new Set(),result=[];
     const previous=history.lastExam||{},wrong=new Set(previous.wrongIds||[]),correct=new Set(previous.correctIds||[]);
     const maxCorrect=mode.repeatCorrectLimit??(mode.engine==='exam'?3:2),maxWrong=mode.repeatWrongLimit??Math.ceil(n*.4);
