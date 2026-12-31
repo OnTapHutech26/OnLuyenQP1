@@ -1101,9 +1101,9 @@
     {
       "id": "cskhss_01_54",
       "topicId": "di_truyen",
-      "question": "Vợ chồng bình thường có con trai bị hemophilia",
+      "question": "Vợ chồng bình thường có con trai bị hemophilia A. Xác suất lần sinh tiếp theo là con trai bị bệnh bao nhiêu?",
       "options": [
-        "Xác suất lần sinh tiếp theo là con trai bị bệnh bao nhiêu? A. 1/4",
+        "1/4",
         "1/8",
         "1/2",
         "3/4"
@@ -1226,7 +1226,7 @@
         "Tế bào u đã chuyển hoàn toàn sang dùng DNA làm năng lượng",
         "Thuốc làm FDG bị phân hủy trong lòng mạch trước khi đến u",
         "Tín hiệu EGFR giảm làm giảm nhập và dùng glucose trước khi u nhỏ lại",
-        "Thuốc làm F-18 trong khối u ngừng phân rã ra positron Hết đề 1"
+        "Thuốc làm F-18 trong khối u ngừng phân rã ra positron"
       ],
       "answerIndex": 2,
       "explanation": "Tín hiệu EGFR giảm làm giảm nhập và dùng glucose trước khi u nhỏ lại. PET phản ánh chuyển hóa, CT phản ánh cấu trúc; thay đổi chuyển hóa thường xuất hiện trước.",
@@ -2341,9 +2341,9 @@
     {
       "id": "cskhss_02_56",
       "topicId": "tong_hop",
-      "question": "HbF gắn 2,3-BPG yếu hơn Hb",
+      "question": "HbF gắn 2,3-BPG yếu hơn HbA. Hệ quả nào đúng ở thai nhi?",
       "options": [
-        "Hệ quả nào đúng ở thai nhi? A. P₅₀ thấp hơn, thai lấy được O₂ từ máu mẹ",
+        "P₅₀ thấp hơn, thai lấy được O₂ từ máu mẹ",
         "P₅₀ thấp hơn, thai nhường O₂ cho máu mẹ",
         "P₅₀ không đổi, thai không cần O₂ từ mẹ",
         "P₅₀ cao hơn, thai lấy được O₂ từ máu mẹ"
@@ -2426,7 +2426,7 @@
         "Từ 400 Pa lên 2000 Pa",
         "Từ 2000 Pa xuống 400 Pa",
         "Từ 1000 Pa xuống 200 Pa",
-        "Từ 2000 Pa xuống 1000 Pa Hết đề 2"
+        "Từ 2000 Pa xuống 1000 Pa"
       ],
       "answerIndex": 1,
       "explanation": "Từ 2000 Pa xuống 400 Pa. 2 × 0,050/(50 × 10⁻⁶) = 2000 Pa (≈ 20 cmH₂O); 2 × 0,010/(50 × 10⁻⁶) = 400 Pa (≈ 4 cmH₂O).",
@@ -3626,7 +3626,7 @@
         "Bilirubin hấp thu mạnh vùng này; tránh băng phiến trong tủ quần áo",
         "Nước hấp thu mạnh vùng này; tránh cho trẻ bú mẹ",
         "DNA hấp thu mạnh vùng này; tránh băng phiến trong tủ quần áo",
-        "Hemoglobin hấp thu mạnh vùng này; tránh cho trẻ bú mẹ Hết đề 3"
+        "Hemoglobin hấp thu mạnh vùng này; tránh cho trẻ bú mẹ"
       ],
       "answerIndex": 0,
       "explanation": "Bilirubin hấp thu mạnh vùng này; tránh băng phiến trong tủ quần áo. Naphthalene trong băng phiến là chất oxy hóa gây tan máu. DNA hấp thu cực đại ở 260 nm. Trẻ vẫn nên bú mẹ đầy đủ.",
@@ -4826,7 +4826,7 @@
         "Tăng số tế bào cơ, thay thế toàn bộ cơ đã bị xơ hóa",
         "Giảm hoạt độ CK trong huyết thanh bằng cách ức chế enzyme này",
         "Khôi phục khung đọc, tạo dystrophin ngắn còn một phần chức năng",
-        "Sửa DNA trong nhân, tạo dystrophin dài bình thường suốt đời Hết đề 4"
+        "Sửa DNA trong nhân, tạo dystrophin dài bình thường suốt đời"
       ],
       "answerIndex": 2,
       "explanation": "Khôi phục khung đọc, tạo dystrophin ngắn còn một phần chức năng. Thuốc chỉ tác động lên mRNA nên phải dùng lặp lại và chỉ phù hợp với một số đột biến nhất định.",
@@ -6026,7 +6026,7 @@
         "6,80 và 320 mOsm/kg",
         "7,40 và 290 mOsm/kg",
         "7,10 và 290 mOsm/kg",
-        "7,10 và 160 mOsm/kg Hết đề 5"
+        "7,10 và 160 mOsm/kg"
       ],
       "answerIndex": 2,
       "explanation": "7,10 và 290 mOsm/kg. pH = 6,1 + log[6/(0,03 × 20)] = 7,10; 2 × 130 + 30 = 290. Toan nặng, thở nhanh bù trừ. Cùng bộ gen với chị nên nguy cơ mắc bệnh cao.",
@@ -7226,7 +7226,7 @@
         "Kết luận thai bị Down và tư vấn chấm dứt thai kỳ ngay",
         "Chọc ối dưới hướng dẫn siêu âm, làm karyotype hoặc QF-PCR",
         "Lặp lại NIPT mỗi tuần cho đến khi kết quả bình thường",
-        "Chụp CT bụng mẹ để xem số nhiễm sắc thể của thai Hết đề 6"
+        "Chụp CT bụng mẹ để xem số nhiễm sắc thể của thai"
       ],
       "answerIndex": 1,
       "explanation": "Chọc ối dưới hướng dẫn siêu âm, làm karyotype hoặc QF-PCR. NIPT phân tích DNA tự do chủ yếu từ nhau thai nên là xét nghiệm sàng lọc. Gia đình được tư vấn trước và sau thủ thuật.",
@@ -8426,7 +8426,7 @@
         "PCR và điện di phân biệt đoạn ngắn hơn 3 bp; nguy cơ 25%",
         "Đo Cl⁻ trong mồ hôi của thai nhi; nguy cơ 100%",
         "Karyotype băng G tìm mất đoạn 3 bp; nguy cơ 25%",
-        "PCR và điện di phân biệt đoạn ngắn hơn 3 bp; nguy cơ 50% Hết đề 7"
+        "PCR và điện di phân biệt đoạn ngắn hơn 3 bp; nguy cơ 50%"
       ],
       "answerIndex": 0,
       "explanation": "PCR và điện di phân biệt đoạn ngắn hơn 3 bp; nguy cơ 25%. Di truyền: Aa × Aa cho 1/4. Lý: DNA âm điện chạy về cực dương, đoạn ngắn đi xa hơn (cần gel phân giải cao). Hóa: mất Phe508 làm CFTR gấp sai.",
@@ -8601,9 +8601,9 @@
     {
       "id": "cskhss_08_09",
       "topicId": "hoa_sinh",
-      "question": "HbF có ái lực với O₂ cao hơn Hb",
+      "question": "HbF có ái lực với O₂ cao hơn HbA. Điều này có lợi gì?",
       "options": [
-        "Điều này có lợi gì? A. Thai nhả O₂ cho máu mẹ nhanh hơn",
+        "Thai nhả O₂ cho máu mẹ nhanh hơn",
         "Mẹ giữ lại được nhiều O₂ hơn cho mình",
         "Thai nhận O₂ từ máu mẹ qua nhau thai dễ hơn",
         "Thai không cần hemoglobin sau khi sinh"
@@ -9626,7 +9626,7 @@
         "1/2 và 100%",
         "1/16 và 25%",
         "1/4 và 50%",
-        "1/16 và 50% Hết đề 8"
+        "1/16 và 50%"
       ],
       "answerIndex": 3,
       "explanation": "1/16 và 50%. Lý: Poiseuille, lưu lượng tỉ lệ r⁴: (1/2)⁴ = 1/16. Di truyền: trội NST thường, Aa × aa cho 1/2. Trẻ có bố mẹ bệnh cần đo LDL sớm.",
@@ -10821,12 +10821,12 @@
     {
       "id": "cskhss_09_60",
       "topicId": "tong_hop",
-      "question": "Điện di hemoglobin ở pH 8,6: HbS di chuyển về cực dương chậm hơn Hb",
+      "question": "Điện di hemoglobin ở pH 8,6: HbS di chuyển về cực dương chậm hơn HbA. Giải thích nào đúng?",
       "options": [
-        "Giải thích nào đúng? A. HbS không mang điện ở pH 8,6 nên đứng yên",
+        "HbS không mang điện ở pH 8,6 nên đứng yên",
         "HbS có khối lượng gấp đôi HbA nên bị gel giữ lại",
         "Thêm Lys tích điện dương nên HbS chạy về cực âm",
-        "Mất Glu tích điện âm nên HbS ít điện tích âm hơn Hết đề 9"
+        "Mất Glu tích điện âm nên HbS ít điện tích âm hơn"
       ],
       "answerIndex": 3,
       "explanation": "Mất Glu tích điện âm nên HbS ít điện tích âm hơn. Di truyền: GAG thành GTG ở codon 6 gen HBB. Hóa: Glu (âm) thành Val (trung tính). Lý: tốc độ trong điện trường tỉ lệ với điện tích.",
@@ -12026,7 +12026,7 @@
         "Không cần dự phòng vì đây là bệnh trội đơn gen",
         "Acid folic 4 mg/ngày, bắt đầu ít nhất 1 tháng trước khi thụ thai",
         "Vitamin A liều cao, bắt đầu 3 tháng trước khi thụ thai",
-        "Acid folic 0,4 mg/ngày, bắt đầu từ tháng thứ tư thai kỳ Hết đề 10"
+        "Acid folic 0,4 mg/ngày, bắt đầu từ tháng thứ tư thai kỳ"
       ],
       "answerIndex": 1,
       "explanation": "Acid folic 4 mg/ngày, bắt đầu ít nhất 1 tháng trước khi thụ thai. Ống thần kinh đóng trong 28 ngày đầu, trước khi nhiều người biết mình có thai. Phụ nữ chưa từng có con bị dị tật này dùng 0,4 mg/ngày.",
@@ -13226,7 +13226,7 @@
         "Ức chế dihydrofolate reductase nên không tạo đủ dTMP cho pha S",
         "Ức chế RNA polymerase II nên không tạo được mRNA ở pha G₁",
         "Gắn vào ribosome 80S nên không tổng hợp được β-hCG",
-        "Gắn vào ống vi thể nên tế bào nuôi dừng ở kỳ giữa Hết đề 11"
+        "Gắn vào ống vi thể nên tế bào nuôi dừng ở kỳ giữa"
       ],
       "answerIndex": 0,
       "explanation": "Ức chế dihydrofolate reductase nên không tạo đủ dTMP cho pha S. Theo dõi β-hCG và siêu âm. Tránh acid folic trong thời gian điều trị; hoãn có thai ít nhất 3 tháng.",
@@ -14426,7 +14426,7 @@
         "20 mg/L",
         "18 mg/L",
         "36 mg/L",
-        "72 mg/L Hết đề 12"
+        "72 mg/L"
       ],
       "answerIndex": 2,
       "explanation": "36 mg/L. 4 × 450/(500 − 450) = 36 mg/L, vượt ngưỡng 10–20 mg/L gây rung giật nhãn cầu, thất điều. Enzyme gần bão hòa nên tăng liều ít cũng nguy hiểm; người mang CYP2C9*3 còn nhạy hơn.",
@@ -15626,7 +15626,7 @@
         "HLA-DR4",
         "UGT1A1*28",
         "CFTR ΔF508",
-        "HLA-B*15:02 Hết đề 13"
+        "HLA-B*15:02"
       ],
       "answerIndex": 3,
       "explanation": "HLA-B*15:02. Alen này khá thường gặp ở người Đông Nam Á, trong đó có người Việt, và liên quan mạnh với hội chứng Stevens-Johnson do carbamazepin.",
@@ -16826,7 +16826,7 @@
         "63 mg",
         "214 mg",
         "21 mg",
-        "476 mg Hết đề 14"
+        "476 mg"
       ],
       "answerIndex": 1,
       "explanation": "214 mg. 0,45 L × 140 g/L × 3,4 mg/g ≈ 214 mg. Muốn giảm 20 g sắt dư cần khoảng 90–95 lần trích.",
@@ -18026,7 +18026,7 @@
         "Không có nguy cơ vì là nữ; gây mê như người bình thường",
         "Nguy cơ mang gen 50%; gây mê tĩnh mạch, tránh khí mê halogen và succinylcholin",
         "Nguy cơ mang gen 25%; có thể dùng khí mê halogen với liều thấp",
-        "Nguy cơ mang gen 100%; không được phẫu thuật trong bất kỳ trường hợp nào Hết đề 15"
+        "Nguy cơ mang gen 100%; không được phẫu thuật trong bất kỳ trường hợp nào"
       ],
       "answerIndex": 1,
       "explanation": "Nguy cơ mang gen 50%; gây mê tĩnh mạch, tránh khí mê halogen và succinylcholin. Cần báo trước cho bác sĩ gây mê và chuẩn bị sẵn dantrolen.",
@@ -18981,9 +18981,9 @@
     {
       "id": "cskhss_16_48",
       "topicId": "di_truyen",
-      "question": "Mẹ nhóm máu O, con nhóm máu",
+      "question": "Mẹ nhóm máu O, con nhóm máu A. Người đàn ông nào sau đây KHÔNG thể là bố của trẻ?",
       "options": [
-        "Người đàn ông nào sau đây KHÔNG thể là bố của trẻ? A. Nhóm B",
+        "Nhóm B",
         "Nhóm AB",
         "Nhóm A",
         "Nhóm A, kiểu gen I^A i"
@@ -19226,7 +19226,7 @@
         "Ceruloplasmin cao, đồng niệu 24 giờ thấp",
         "Ceruloplasmin thấp, đồng niệu 24 giờ cao",
         "Acid uric cao, hoạt độ HPRT thấp",
-        "Ferritin cao, độ bão hòa transferrin cao Hết đề 16"
+        "Ferritin cao, độ bão hòa transferrin cao"
       ],
       "answerIndex": 1,
       "explanation": "Ceruloplasmin thấp, đồng niệu 24 giờ cao. Anh chị em ruột có 25% nguy cơ mắc bệnh, cần tầm soát dù chưa có triệu chứng.",
@@ -20426,7 +20426,7 @@
         "Không ảnh hưởng vì FDG không dùng chung chất vận chuyển với glucose",
         "Dương tính giả vì glucose trong máu cũng phát ra positron",
         "Không ảnh hưởng vì F-18 phân rã nhanh hơn khi đường huyết cao",
-        "Âm tính giả vì glucose cạnh tranh với FDG qua GLUT và hexokinase Hết đề 17 Phiếu trả lời Họ tên: \t Đề số: \t Điểm: Tô kín một ô cho mỗi câu."
+        "Âm tính giả vì glucose cạnh tranh với FDG qua GLUT và hexokinase"
       ],
       "answerIndex": 3,
       "explanation": "Âm tính giả vì glucose cạnh tranh với FDG qua GLUT và hexokinase. Bệnh nhân cần nhịn ăn ít nhất 4–6 giờ, đường huyết nên dưới khoảng 11 mmol/L trước khi tiêm FDG.",
